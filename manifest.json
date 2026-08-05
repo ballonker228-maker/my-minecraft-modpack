@@ -1,0 +1,3870 @@
+{
+  "servers.dat": {
+    "Hash": "fd32c7b51848ca06077c40bd309f1c3204f1c77168cbe2e59c5d446cfcb01058",
+    "Size": 15621
+  },
+  "config/additionalplacements-client.toml": {
+    "Hash": "b509617cae6e7431f7cd65cded863d727ee5ffafa78dc766de719c81f5400228",
+    "Size": 4382
+  },
+  "config/additionalplacements-common.toml": {
+    "Hash": "18d2e6e03a31f2e86abdfad941b582d212df86a19a4d88f9e7e5ddd31536686f",
+    "Size": 2513
+  },
+  "config/additionalplacements-startup.toml": {
+    "Hash": "d4f0456198481cdab7574f49c11b58f1d5ddf0686f928414b388151a7827364c",
+    "Size": 3032
+  },
+  "config/ad_astra-client.jsonc": {
+    "Hash": "eff1be886673bc30e4dde7030f6970915c5c1c648d671f81bae5c941025705b3",
+    "Size": 493
+  },
+  "config/ad_astra.jsonc": {
+    "Hash": "52e9c20de34fd2fd4c0410697538922c8a63591da58117c40c88c681e08f7264",
+    "Size": 3039
+  },
+  "config/aiimprovements-common.toml": {
+    "Hash": "08a9f7c6f63bd35d49b15fa5bccd8cdf667f21af0c9a8cb2ab5998eb598ee7c3",
+    "Size": 6211
+  },
+  "config/alekiships-client.toml": {
+    "Hash": "4a677fe64e61836f0cde7a297c66026b7b57080713226983d3e4ee6c60233f2f",
+    "Size": 150
+  },
+  "config/alltheleaks.json": {
+    "Hash": "ed68f0c0b35f9ebbb3d3f93a4913e314b04bfdeab480fc7683bd6ae392cd2e0e",
+    "Size": 278
+  },
+  "config/ambientsounds-client.json": {
+    "Hash": "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c",
+    "Size": 4198
+  },
+  "config/appleskin-client.toml": {
+    "Hash": "e6609ffbea927ee6390b1317bb6f3abb3f31ee591ca5c1d5e748f5e625fefea1",
+    "Size": 1361
+  },
+  "config/astikorcarts-common.toml": {
+    "Hash": "675b1722c214c4434db25850d08b9c903f8b3e1a7b9b3eb1e7b5f84351a3ef90",
+    "Size": 1660
+  },
+  "config/attributefix.json": {
+    "Hash": "099ba6601decb008cc685c2a7f09b2ce8597c847c345bc923b32b7a5d7be4691",
+    "Size": 4860
+  },
+  "config/balm-client.toml": {
+    "Hash": "4719b58de048b9b8666d2d5f3b880361a5bef0419420804355e987d96fa9e9e1",
+    "Size": 797
+  },
+  "config/balm-common.toml": {
+    "Hash": "4719b58de048b9b8666d2d5f3b880361a5bef0419420804355e987d96fa9e9e1",
+    "Size": 797
+  },
+  "config/buildinggadgets2-common.toml": {
+    "Hash": "069c794385b6ddcaa7c1753abea1eabf7b75b4151978d1baaafe19298c2f6c36",
+    "Size": 1232
+  },
+  "config/carryon-client.toml": {
+    "Hash": "eb247bd22d2ae144c4cb1a2f24862e6aeb1467167d36112258ad36b6da0597db",
+    "Size": 590
+  },
+  "config/carryon-common.toml": {
+    "Hash": "9c31f7f00ebe4025a6a11ee6257fe672b57866f7ec6206f97656b6cdf095b0b1",
+    "Size": 7153
+  },
+  "config/caveman.toml": {
+    "Hash": "206d421a57fd2bc001be93a55e0fefc5605004ee3bd8b7cb750c9611372b5991",
+    "Size": 41
+  },
+  "config/chalk-client.toml": {
+    "Hash": "ce3f311460e4198f74c6a9f8bb8ad0ddcb12f00d20760f3edff929d666815392",
+    "Size": 449
+  },
+  "config/chalk-common.toml": {
+    "Hash": "debad7d9ab78bbd42563c5e8e24b974590f8a83a2dd9fb3adcaa7f81777b75dd",
+    "Size": 1247
+  },
+  "config/comforts-server.toml": {
+    "Hash": "24702276d0b1d6f7b5e94b4b34cbc5bd426c524a31bc005231324fc1b7976438",
+    "Size": 1854
+  },
+  "config/computercraft-client.toml": {
+    "Hash": "74a4490a9e22547861cccba0a9cf729be26b2a482ca3fd2c694ea0f4d08e77f2",
+    "Size": 567
+  },
+  "config/constructionwand-client.toml": {
+    "Hash": "49dab16d69ef53b3846431d403918762dc0b22a4efba307c80894eeec64a1118",
+    "Size": 846
+  },
+  "config/corpsecurioscompat-common.toml": {
+    "Hash": "55245c61420b1403ebe9c37bf63a4c4ccb98b234cdb128a5bf14c1f46370889a",
+    "Size": 292
+  },
+  "config/cosmeticarmorreworked-client.toml": {
+    "Hash": "1f09257bc11babe19b5e78bce02ed7dcade4efab2a9353008bacb96ddd6bd75f",
+    "Size": 1230
+  },
+  "config/cosmeticarmorreworked-common.toml": {
+    "Hash": "ad632cac4e88a5138ae60ff7304bb3586eb93e9d3b34f241e5d532c1e5d19e7e",
+    "Size": 379
+  },
+  "config/craftingtweaks-common.toml": {
+    "Hash": "7ac94e5c0a1bfbe7611666c05491a2da0009940cfa6e7886d6a4f6051f672c09",
+    "Size": 1224
+  },
+  "config/create-client.toml": {
+    "Hash": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c",
+    "Size": 4397
+  },
+  "config/create-common.toml": {
+    "Hash": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296",
+    "Size": 157
+  },
+  "config/createaddition-common.toml": {
+    "Hash": "97d4858e0b7612ff5926755455d9e0c5b1b91b566e0b576027d16dd4b23d2891",
+    "Size": 4446
+  },
+  "config/createpickywheels-common.toml": {
+    "Hash": "1cc12fd7e767fc1b7f807a42281bec64bea443cce9e24814d938c001e3cc17fa",
+    "Size": 1919
+  },
+  "config/create_connected-common.toml": {
+    "Hash": "8a0892dc26e5540f987ccfa440fae00d72830fc4f2cdfae820682779ea9c7a77",
+    "Size": 1715
+  },
+  "config/create_hypertube-client.toml": {
+    "Hash": "758713575b187195367bcc8f0459b5e079c689eaa846556df5d452f1411a5555",
+    "Size": 206
+  },
+  "config/cucumber-client.toml": {
+    "Hash": "8728108be29b34595d998261b40bba3ffb58f0def0dbe3b5c0e48c4fb708a3bc",
+    "Size": 171
+  },
+  "config/cucumber-common.toml": {
+    "Hash": "186e94e7d3f74e5d731cd69e30f8a1e0a300c3fbbfcf92dc5ddb9d8b9d96eeeb",
+    "Size": 398
+  },
+  "config/curios-client.toml": {
+    "Hash": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc",
+    "Size": 706
+  },
+  "config/curios-common.toml": {
+    "Hash": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea",
+    "Size": 161
+  },
+  "config/deafission-common.toml": {
+    "Hash": "45f853cf6bea12202c334581fcc22e031321f0920c4e8ebb179c627759414ff9",
+    "Size": 101
+  },
+  "config/decay_2012-client.toml": {
+    "Hash": "25f347a0be14031090917545e2f06dbaf6affb242b2b90302db33762d06ee289",
+    "Size": 1108
+  },
+  "config/diggerhelmet-common.toml": {
+    "Hash": "299b7bb25f2a19f283f54e725dcd2527ca558d9f37b010cc95cb4defb4a40f6d",
+    "Size": 1040
+  },
+  "config/do_a_barrel_roll-client.json": {
+    "Hash": "c3b8b81ab6fe44c807fb854bc7ad09bd09b8f9f646785768eb8eb649a29dc130",
+    "Size": 1694
+  },
+  "config/do_a_barrel_roll-server.json": {
+    "Hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "Size": 2
+  },
+  "config/embeddium-fingerprint.json": {
+    "Hash": "cc5550368a0a265ef7d6b9624e3429b710ec3de36e959d123a085129422d32c1",
+    "Size": 427
+  },
+  "config/embeddium-mixins.properties": {
+    "Hash": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+    "Size": 269
+  },
+  "config/embeddium-options.json": {
+    "Hash": "da63bcc34336efd3b8800bfe50470a8da28e46d5eca363c43d6996197cd2151d",
+    "Size": 851
+  },
+  "config/emi.css": {
+    "Hash": "9fa24b9307a960428865fddf89bf18ad0659141055e918cd113a3e510a2d2b7f",
+    "Size": 10186
+  },
+  "config/endermanoverhaul-client.jsonc": {
+    "Hash": "5d9315a8ce308b193ca880f5a782879c0f117861b08ccb38baed6d049e29b26a",
+    "Size": 39
+  },
+  "config/endermanoverhaul.jsonc": {
+    "Hash": "9502aced0fb4379a4a5e72c484fb155ffcdf80aff96f8f88ed4a0111b42d9003",
+    "Size": 930
+  },
+  "config/entityculling.json": {
+    "Hash": "e92e6772c4b6ec28b9c179c80831d56d11fc65064591424a120133d397b2ab49",
+    "Size": 2228
+  },
+  "config/epicfight-client.toml": {
+    "Hash": "3c81771137d79fbaf3ef228adb4f6334761e1129a942ffadca2f8d5759b723a0",
+    "Size": 2686
+  },
+  "config/epicfight-common.toml": {
+    "Hash": "38b6eabbf557c9089adf939d8303a67f12c98e9c78c01c1265e414b3f8943b6c",
+    "Size": 533
+  },
+  "config/etched-client.toml": {
+    "Hash": "f2ba2f9022471e4b945cf7ed31a3392dd2c62bbee46f4776c47dcc5a812a5915",
+    "Size": 207
+  },
+  "config/everycomp-client.toml": {
+    "Hash": "c868e4a51a63df55559537615761232bc26fdecbb5aa940eb328e30e077c4c63",
+    "Size": 322
+  },
+  "config/everycomp-common.toml": {
+    "Hash": "6ac76e854e780ef7a2d7de16c6ba628b2048cd94e66cfddcc9478dc1688b2315",
+    "Size": 1234
+  },
+  "config/everycomp-entries.toml": {
+    "Hash": "99aba109deafe5030bd7725f1f62aa3a5b50b40b3b9a4fe1826afd0d5e45e2ee",
+    "Size": 1252
+  },
+  "config/everycomp-hazardous.toml": {
+    "Hash": "036db5ce21e7d0d15a6582348dfcbc3587cab8896eadd3a01c96c7ef84ee1146",
+    "Size": 2613
+  },
+  "config/expatternprovider-common.toml": {
+    "Hash": "cfb45d26fe755ffa2ed6848b2cefe009de1bd6e986ae963a72dac1b3c09317c1",
+    "Size": 1216
+  },
+  "config/exposure-client.toml": {
+    "Hash": "4ad8b1ff7452bc6314a778a45ecc370fef4b586963c650f8836de2ce110ee4f0",
+    "Size": 3410
+  },
+  "config/exposure-common.toml": {
+    "Hash": "03666ca5d1fd2fa23406e92532186b0e729c46ed1fbce4aee88a26e237d77558",
+    "Size": 2369
+  },
+  "config/fallingtrees_client.json": {
+    "Hash": "999a84563549e098978ef10d8cc7e3fc5f71145d44095097625154b4de8e73c8",
+    "Size": 233
+  },
+  "config/fallingtrees_common.json": {
+    "Hash": "ce701a2e8375a08c6e4cf6ac95678d5cd2f09cab7151aff78f8e7465520a962d",
+    "Size": 2372
+  },
+  "config/fastbench.cfg": {
+    "Hash": "240a14e19d211945629e719c0df4ff6b537d26fcf58b514b7f7c731b3ad69183",
+    "Size": 541
+  },
+  "config/fastsuite.cfg": {
+    "Hash": "44198ad591572d87a9f71b0b636229d91508a8c971f9dca907bed3c6d6754193",
+    "Size": 918
+  },
+  "config/ferritecore-mixin.toml": {
+    "Hash": "53e846d82c80068ec5284c27aef9a67b6cdcebea31fcce2a33c1cfd6125c7ed1",
+    "Size": 1516
+  },
+  "config/flywheel-client.toml": {
+    "Hash": "0dbfa4121b760a787f33d0953e1a8caddc3c64edf2020fcf1fca67deca8a1d1c",
+    "Size": 622
+  },
+  "config/fml.toml": {
+    "Hash": "4b9e1f5b9c84ceff8eebff012a1f2530c20659627b3e5e397e88a78e69d746d5",
+    "Size": 1147
+  },
+  "config/forge-client.toml": {
+    "Hash": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+    "Size": 1628
+  },
+  "config/framedblocks-client.toml": {
+    "Hash": "973a9e319c877b509ba81b548700217034d7d3c75c242ec6673ce004abfcf6cb",
+    "Size": 5520
+  },
+  "config/framedblocks-common.toml": {
+    "Hash": "3df7937868159c8c2570d09c9ef9e0a1127dfbab70c3404c8fd069c7390d39ff",
+    "Size": 93
+  },
+  "config/ftbbackups2.json": {
+    "Hash": "7e88163a0edc7f75f7b0d79bc700f262cb80d6bf522f1dc150369069e54805da",
+    "Size": 3428
+  },
+  "config/ftbxmodcompat.snbt": {
+    "Hash": "9abe2c7f784810cac3ca71c74d02aacd5fe6861d744cb143d077a525a2b42e76",
+    "Size": 521
+  },
+  "config/grapplemod.toml": {
+    "Hash": "0390dfc8ee58e0c47bd52b9649fcbeffc2664f104a7a42b629269a22308a3dee",
+    "Size": 5251
+  },
+  "config/greate-recipes.yaml": {
+    "Hash": "66622b4abb4901191a4199f557f18c93bb91564b99a6ffc255976acbf64e1c57",
+    "Size": 434
+  },
+  "config/gtceu.yaml": {
+    "Hash": "0f91f9430e39a1a1bd241ad0a701cc6643ddb05d8a2c797ea22199c5025c2c74",
+    "Size": 20576
+  },
+  "config/guideme.toml": {
+    "Hash": "89a3f43b3cb90476c75121fecdd5f77375e6a95bfbd7f8bb057574e70cec660c",
+    "Size": 563
+  },
+  "config/hangglider-client.toml": {
+    "Hash": "0de7107881d0628a90da9d84dfb76f46e4e3aa69b823081368af9e099643ce50",
+    "Size": 361
+  },
+  "config/immediatelyfast.json": {
+    "Hash": "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa",
+    "Size": 1060
+  },
+  "config/immersive_aircraft.json": {
+    "Hash": "ecb0fc35f0fb9fca60c7ffed76d9379159c76585d10fe6b609efa74b2caa8537",
+    "Size": 1518
+  },
+  "config/invtweaks-client.toml": {
+    "Hash": "1781fe2b6626601b6ae8e893403d32fe49e1e39553b10d3d05fa54b56c8b0b4f",
+    "Size": 5115
+  },
+  "config/letmedespawn.json": {
+    "Hash": "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e",
+    "Size": 72
+  },
+  "config/lithium.properties": {
+    "Hash": "b87ee52fdc722ce1497e7ff55fdbd0660fc9df40c8f2f8167465cab55a388f0d",
+    "Size": 349
+  },
+  "config/lithostitched.json": {
+    "Hash": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df",
+    "Size": 284
+  },
+  "config/lmft.json": {
+    "Hash": "4846032c4ea16277b5ba5622f77017472c15b6b23a60fc144c3e2959f91f6ee9",
+    "Size": 33
+  },
+  "config/lodestone-client.toml": {
+    "Hash": "0d5d3f6d9c15663c62c18b27d7ff826bc5edf776ccb0d6279fb3b6bc9aa5553e",
+    "Size": 880
+  },
+  "config/lootr-client.toml": {
+    "Hash": "4e37c085446f2a5be3a3cc4765ffc9657e71473245574c3e398c64fef07615a0",
+    "Size": 243
+  },
+  "config/lootr-common.toml": {
+    "Hash": "5c7b9fac1323c283e00bd479e4c6a20b82e3e454a7c116945d7716de8e20e353",
+    "Size": 6506
+  },
+  "config/measurements-client.toml": {
+    "Hash": "64ea715f958f4d6388691e2e8e76e2afcfe281e7b6e19c5ac5221563a2ec95a9",
+    "Size": 705
+  },
+  "config/megacells.json": {
+    "Hash": "b9d8a859859ce598ea852230e4d18726756f89b371c03dce59c9ffe5025318d2",
+    "Size": 30
+  },
+  "config/merequester-common.toml": {
+    "Hash": "a87e0e5a2bacb1c4c5399265ba2615d6b697f1a23513dad44044b18d400f1015",
+    "Size": 350
+  },
+  "config/modernfix-common.toml": {
+    "Hash": "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66",
+    "Size": 107
+  },
+  "config/modernfix-mixins.properties": {
+    "Hash": "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0",
+    "Size": 6643
+  },
+  "config/moonlight-client.toml": {
+    "Hash": "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08",
+    "Size": 1027
+  },
+  "config/moonlight-common.toml": {
+    "Hash": "a9426a4ac57696e303947f831e5357ec53870d16a2d83304581be0db6e9b9691",
+    "Size": 649
+  },
+  "config/morered-client.toml": {
+    "Hash": "ff00fc95814ad2f0a5932603ff119904e278f0020aa994cebba92aa1827c1c96",
+    "Size": 245
+  },
+  "config/MouseTweaks.cfg": {
+    "Hash": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+    "Size": 135
+  },
+  "config/naturescompass-client.toml": {
+    "Hash": "4215398614d28a24d2fe39593bf25981dd67ae46f85bc710ee07ba2d37c74c0b",
+    "Size": 432
+  },
+  "config/naturescompass-common.toml": {
+    "Hash": "538aae74ea0b2f15762899e6ee36bb9df856c2a60ca6266b74d0b2008394fc2b",
+    "Size": 2126
+  },
+  "config/nerb.yaml": {
+    "Hash": "dceda831a1a2585df3fb5f3baae348eb43a7179ced0609a8a47869dfb0243d71",
+    "Size": 547
+  },
+  "config/oculus.properties": {
+    "Hash": "6cd7e8c2547023ea562717191bd7dbbd021de9053fddfbbd4d8f7b365f4a847d",
+    "Size": 279
+  },
+  "config/packetfixer.properties": {
+    "Hash": "27fd69ff2f3e7d36c3faf09a22ff173a1f72e140cf3c3c295d58d87d6791d1ac",
+    "Size": 489
+  },
+  "config/particular-common.toml": {
+    "Hash": "0eeec5e9bdfaee0dc353908131e3421c6cc79ff8930e6d69b99f17d8abb13445",
+    "Size": 3083
+  },
+  "config/patchouli-client.toml": {
+    "Hash": "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068",
+    "Size": 1091
+  },
+  "config/ponder-client.toml": {
+    "Hash": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8",
+    "Size": 619
+  },
+  "config/railways-client.toml": {
+    "Hash": "f8123939190b704403ec8acdfb72be0c21398414c372038c8ee7b7ef60af9e6c",
+    "Size": 2103
+  },
+  "config/railways-common.toml": {
+    "Hash": "1f660c8bd0c374799862392ef7a56253544f5adaf653e59386cd1eb34f94fa2f",
+    "Size": 337
+  },
+  "config/resourceful-config-web.json": {
+    "Hash": "877892cdfef2260b2db7fa0eabae99eaecf54d8322dc9ba139be63019c497c4e",
+    "Size": 196
+  },
+  "config/sandwormmod-common.toml": {
+    "Hash": "17dd8abfe432be2fe7d4b0c8ad16b46ac0089741b0e8add3a1cb07dd2bba566f",
+    "Size": 1397
+  },
+  "config/saturn-optimizations.toml": {
+    "Hash": "47019e25dcb00d2d1da22d725095dc39bcbbf10cdfb8429d8d5a97b231a272b3",
+    "Size": 445
+  },
+  "config/showcaseitem-common.toml": {
+    "Hash": "e9b755277e1aeeeec0126ac8b953d15de521d7087c83ca0412df89b85bfcad18",
+    "Size": 78
+  },
+  "config/sidebar_buttons.json": {
+    "Hash": "c15e8bc2e15de3248b51d2c7a582bb01a1235be123c24348c1393c6d9cefb137",
+    "Size": 162
+  },
+  "config/simplystacked-common.toml": {
+    "Hash": "50716e3757d8bda9f6e6207aaecf2d715a6fbc574eb2c5cd289200965caa495e",
+    "Size": 107
+  },
+  "config/smoothboot.json": {
+    "Hash": "8fb262662f6ee6d6f88256a2b628f7519f3eede1104d6e20a80523ce4a21cad1",
+    "Size": 197
+  },
+  "config/sns-client.toml": {
+    "Hash": "ff70ebd5247e5b8087a44022784c4975f624257168cc2f7fd89b109cf109ce3f",
+    "Size": 417
+  },
+  "config/sns-common.toml": {
+    "Hash": "1153bc4d5167234e7fc6967bf23881ed9bc172f3a93f33baa52840be2c46c041",
+    "Size": 91
+  },
+  "config/sodiumdynamiclights-client.toml": {
+    "Hash": "64d2ce1b1675f17e0807180b9680ef9c97e4b92ac86962b7cbf27f0db4926eb6",
+    "Size": 659
+  },
+  "config/sophisticatedbackpacks-common.toml": {
+    "Hash": "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506",
+    "Size": 122
+  },
+  "config/sophisticatedcore-client.toml": {
+    "Hash": "06813199751af809ce5043408f99066b30dccfa72b2597d74543dfa6b64e8d36",
+    "Size": 351
+  },
+  "config/sophisticatedcore-common.toml": {
+    "Hash": "18efac1c1eb33f4179f79688d461624bfa4496887bf2d9bc01bd0946e948a529",
+    "Size": 112
+  },
+  "config/soulbinding-common.toml": {
+    "Hash": "b96c792dec99c5c11c45b3d27c180b03012525ba72735c8d75b46876a76a0514",
+    "Size": 2272
+  },
+  "config/tacz-client.toml": {
+    "Hash": "c5e8537053c214765251e81225d85a1290c059f67f7efa2347c8c07a85ebdec1",
+    "Size": 3712
+  },
+  "config/tacz-common.toml": {
+    "Hash": "2c5645c6cb879b8f1917d4473c5b6c26fc57cc814d408703c9ac774f3b523958",
+    "Size": 2172
+  },
+  "config/tacztweaks.json": {
+    "Hash": "edfc1f686ed39bb5d5236ca19760c5c53e0e3d5379a4bb934e59ea4b47a1263e",
+    "Size": 2952
+  },
+  "config/tfc-client.toml": {
+    "Hash": "7892eac56c5fb5847410a140599f380c254662018030ad35a15bb46f1d69264a",
+    "Size": 5765
+  },
+  "config/tfc-common.toml": {
+    "Hash": "15d05d1d0c5737b368fb8f59f1caf412ed19f6a425116e80bca4fff223dfe5da",
+    "Size": 1210
+  },
+  "config/tfcagedalcohol-client.toml": {
+    "Hash": "0e230e247ef6b5631f0d779dec5e3f03bcd88555e5081f0824b9618e2509f52e",
+    "Size": 247
+  },
+  "config/tfcambiental-client.toml": {
+    "Hash": "1eecb28bd6ce91c9e360cc62b828729b216f68a61e02fa6f466cd02ba8106091",
+    "Size": 806
+  },
+  "config/tfcambiental-common.toml": {
+    "Hash": "74c75bbbd7c9c1790a4ac3eca5848b7fa55657d5eb6f7754929b787242cabc9b",
+    "Size": 1418
+  },
+  "config/tfcastikorcarts-common.toml": {
+    "Hash": "97292825b89e6872f219da4ddd774bfa01e5eaab32c3a9d1d989ce40ebbf5902",
+    "Size": 1734
+  },
+  "config/tfcgenviewer.toml": {
+    "Hash": "7a8dffa10dd54dc648adec45aaa7bc6e3deb5aa5f9849ba76b7551cf4776c8b9",
+    "Size": 652
+  },
+  "config/tfcgroomer-client.toml": {
+    "Hash": "fdfd1cb06e6cba0c803fead8db5b215d2c8acf8455e915db94ba34ddfbb412e6",
+    "Size": 173
+  },
+  "config/tfchotornot-common.toml": {
+    "Hash": "8b89c7097195733b431f8028bbfd041112590b71cac2691fb6a10da2f2a9828c",
+    "Size": 1902
+  },
+  "config/tfcimprovedbadlands-common.toml": {
+    "Hash": "a961d39234232b3a0c187d1c910a33ddffac59e2dba645162398bace8b63776a",
+    "Size": 727
+  },
+  "config/tfclunchbox-common.toml": {
+    "Hash": "799192e9e1f67c5bd18f898ad8e4fb0b8ff2554bd5a69a0b8f10adb1081c5f04",
+    "Size": 350
+  },
+  "config/tfcstructuremodc-common.toml": {
+    "Hash": "3d29f1312d2c893a7938e977f3ca03ddeffd1c787e7405459601f252dc2c6f24",
+    "Size": 316
+  },
+  "config/tfc_punishment_for_death-common.toml": {
+    "Hash": "8c6a635d71feca126f002f6baf0a706a515b0ef8ea938223ee5f220bba04b571",
+    "Size": 1688
+  },
+  "config/tfc_tumbleweed-common.toml": {
+    "Hash": "dd7de574b74c651046f6d3e5b7a4179231fc2f095480ef52fa410c9eef6f1bcc",
+    "Size": 1122
+  },
+  "config/tfg-client.toml": {
+    "Hash": "79be810deaefd5fa418dbaa3251a4fa7b6a9492a3388d827a9bbe71f0f78462d",
+    "Size": 214
+  },
+  "config/tfg-common.toml": {
+    "Hash": "7d5474d371b4e7a073bf67de9f3f6e27c4d80ebb00cdc78dbddcaa79375f6dba",
+    "Size": 144
+  },
+  "config/toolbelt-client.toml": {
+    "Hash": "dfe8d07c832c05d517cf5bb50798c7678fc529ed4a4bc41367314abf9b40bc5f",
+    "Size": 871
+  },
+  "config/toolbelt-common.toml": {
+    "Hash": "b2e66325535b673063f023e6b99d9ba072a202ef3823b0543f446e0730ec62b9",
+    "Size": 741
+  },
+  "config/transition.json": {
+    "Hash": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+    "Size": 97
+  },
+  "config/trender.json": {
+    "Hash": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2",
+    "Size": 44
+  },
+  "config/tumbleweed-common.toml": {
+    "Hash": "8da919d5ec927450c66497e2dba34aaa2e1993d017ee7654f3bdde26d09686f2",
+    "Size": 738
+  },
+  "config/vintageimprovements-client.toml": {
+    "Hash": "6f0f295e9b8c103103cc2af8cbc52437ed4a00d3ab48ebabbc068f54d175b3e8",
+    "Size": 2016
+  },
+  "config/vintageimprovements-common.toml": {
+    "Hash": "253bb32936399eb33862c9fba4de0c0d9ceae12fdf033ffb7423cc2a4cfbf7aa",
+    "Size": 237
+  },
+  "config/voicechat-client.toml": {
+    "Hash": "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5",
+    "Size": 94
+  },
+  "config/waterflasks-common.toml": {
+    "Hash": "5e5df3500a041a1f28d976d9e620bd64392cade6b1b73a1a986de81381bcc8a6",
+    "Size": 308
+  },
+  "config/waves-common.toml": {
+    "Hash": "60a66f659cb23f7002b84720c81ccaa1bb002073b4338ed224a219054942185c",
+    "Size": 3433
+  },
+  "config/waystones-common.toml": {
+    "Hash": "4cf1d13d8827bcdce75acadb1f3ea24732fd6fa6575ec8a261a37b21c481674d",
+    "Size": 6956
+  },
+  "config/wom-client.toml": {
+    "Hash": "15fd94c0bf9fb491c4b9344064f3d5ce994a731d351ad89be89e5f1430ac35fb",
+    "Size": 194
+  },
+  "config/wom.toml": {
+    "Hash": "74947dc61dad14d5cfdc7ac3723d0c31708ec7fa2f114097bdcf68f6b4b9603f",
+    "Size": 160
+  },
+  "config/woodencog-common.toml": {
+    "Hash": "d944bfb336fcbb6ff934013788e853d018dd7d15cb1eb8dad73d960fb9760760",
+    "Size": 3023
+  },
+  "config/xaerohud.txt": {
+    "Hash": "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c",
+    "Size": 123
+  },
+  "config/xaerominimap-common.txt.backup0": {
+    "Hash": "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f",
+    "Size": 145
+  },
+  "config/xaeropatreon.txt": {
+    "Hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Size": 0
+  },
+  "config/xaeroworldmap-common.txt.backup0": {
+    "Hash": "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f",
+    "Size": 120
+  },
+  "config/xaeroworldmap.txt.backup0": {
+    "Hash": "6028733f967d0d0f6a80dd236d3dcc7d2446912c719ab9a7d3f83d8624d9b92d",
+    "Size": 1218
+  },
+  "config/xray-client.toml": {
+    "Hash": "e4a2747c0061ad30217b4aca0212ba101377fb4f105ceade003f593a65eeac3f",
+    "Size": 633
+  },
+  "config/yacl.json5": {
+    "Hash": "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820",
+    "Size": 35
+  },
+  "libraries/minecraft.ico": {
+    "Hash": "525413579530e6117c1e350052ddeaffddd1ea4e674bcbb0d70a5866ee817007",
+    "Size": 151168
+  },
+  "libraries/tlicon.ico": {
+    "Hash": "9dd7020d04753294c8fb694ac49f406de9adad45d8cdd43fefd99fec3659e946",
+    "Size": 119386
+  },
+  "mods/alltheleaks-1.1.11.20.1-forge.jar": {
+    "Hash": "7b8e945da294b745e6aed9f88f28e232a767e032d7c2b8137a8ef36421d9fb33",
+    "Size": 1187126
+  },
+  "mods/appleskin-forge-mc1.20.1-2.5.1.jar": {
+    "Hash": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+    "Size": 47428
+  },
+  "mods/architectury-9.2.14-forge.jar": {
+    "Hash": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+    "Size": 580602
+  },
+  "mods/balm-forge-1.20.1-7.3.41-all.jar": {
+    "Hash": "053205e3dac0d19fcff4aa3d4f5e4df48d3398b54d446d65fb918c520429e11a",
+    "Size": 559741
+  },
+  "mods/cloth-config-11.1.136-forge-1.20.1.jar": {
+    "Hash": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+    "Size": 1181413
+  },
+  "mods/Clumps-forge-1.20.1-12.0.0.4.jar": {
+    "Hash": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+    "Size": 20299
+  },
+  "mods/create-1.20.1-6.0.8 (1).jar": {
+    "Hash": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+    "Size": 19170905
+  },
+  "mods/curios-forge-5.14.1-1.20.1.jar": {
+    "Hash": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+    "Size": 398066
+  },
+  "mods/embeddium-0.3.31\u002Bmc1.20.1.jar": {
+    "Hash": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+    "Size": 1320675
+  },
+  "mods/entityculling-forge-1.10.5-mc1.20.1.jar": {
+    "Hash": "db0ee6aaf7e78d758885969e1d237e6efef07109195d4bb81fa06b304ddc12aa",
+    "Size": 1590221
+  },
+  "mods/fastsuite-1.20.1-5.1.2.jar": {
+    "Hash": "5e05cb3ce05785a0061a41b7a83443074a6c26dd7d9db75c453fa2487481d54e",
+    "Size": 26600
+  },
+  "mods/ferritecore-6.0.1-forge-1.20.1 (1).jar": {
+    "Hash": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+    "Size": 123034
+  },
+  "mods/Firmalife-1.20.1-2.1.28.jar": {
+    "Hash": "d6379c5536360feeb9c7b2334764917c8441762a28b08edc2ce2122c55d17737",
+    "Size": 4671061
+  },
+  "mods/flywheel-forge-1.20.1-1.0.jar": {
+    "Hash": "8cc5e69f9648e6b8aa2a0524ef03a689be626fa164ea6ece1d2e391324b5d670",
+    "Size": 860893
+  },
+  "mods/framework-forge-1.20.1-0.8.0.jar": {
+    "Hash": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+    "Size": 383868
+  },
+  "mods/ImmediatelyFast-Forge-1.5.5-1.20.4.jar": {
+    "Hash": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+    "Size": 532063
+  },
+  "mods/Jade-1.20.1-Forge-11.13.2 (1).jar": {
+    "Hash": "31949971a7a8d5a5bc95ad9d400cbedfd2d65ffbfb3cea7c0b2fa3b47431a0a5",
+    "Size": 552486
+  },
+  "mods/jei-1.20.1-forge-15.20.0.133 (1).jar": {
+    "Hash": "4d59c2fd5cea526e5bd1017bb3166d83bb31afba81b3d43cd1f04a0c7df547bb",
+    "Size": 1409767
+  },
+  "mods/LuckPerms-Forge-5.4.102.jar": {
+    "Hash": "935beff65a4d248880e004ccb5fc2f1cc5d63d3f24870ff8d472cbefa31016da",
+    "Size": 1398478
+  },
+  "mods/modernfix-forge-5.27.66-mc1.20.1.jar": {
+    "Hash": "7db0c735b9037937757dcc9d40e0b6e2dee5f01336096e1a3a2a371ed0cfda4d",
+    "Size": 1002234
+  },
+  "mods/NaturesCompass-1.20.1-1.12.0-forge.jar": {
+    "Hash": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+    "Size": 227495
+  },
+  "mods/oculus-mc1.20.1-1.8.0.jar": {
+    "Hash": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+    "Size": 2851119
+  },
+  "mods/Patchouli-1.20.1-85-FORGE.jar": {
+    "Hash": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+    "Size": 642732
+  },
+  "mods/placebo-1.20.1-8.6.3.jar": {
+    "Hash": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+    "Size": 282474
+  },
+  "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar": {
+    "Hash": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
+    "Size": 511601
+  },
+  "mods/tacz-1.20.1-1.1.8-hotfix.jar": {
+    "Hash": "9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77",
+    "Size": 57465167
+  },
+  "mods/TerraFirmaCraft-Forge-1.20.1-3.2.23 (1).jar": {
+    "Hash": "202da52194b752ba1de2aec16483cc92ad1cdcfce90a503013d42a1c7e90519e",
+    "Size": 47426299
+  },
+  "mods/tl_skin_cape_forge_1.20-1.38.jar": {
+    "Hash": "a6aa1286aa847ff9b6029c8901bbad30e05b4bcbc967142125c35499dfe5f5d3",
+    "Size": 1180127
+  },
+  "mods/voicechat-forge-1.20.1-2.6.20 (1).jar": {
+    "Hash": "6267a07e367ea4aa37b3c09f30aeb50148e22e6a28fc885c0c5da4f7fdc189ee",
+    "Size": 4911858
+  },
+  "mods/waystones-forge-1.20.1-14.1.20.jar": {
+    "Hash": "5ecc6535596b5954f6293224be6b35805c64f4d4aedc2b9e32d9508dd529cabd",
+    "Size": 533738
+  },
+  "mods/woodencog-1.2.17-1.20.1.jar": {
+    "Hash": "d62751b953f43090b8502c025fbb85b04b3523910ece3377d7a1645ef5eb7132",
+    "Size": 1439621
+  },
+  "mods/xaerominimap-forge-1.20.1-26.4.2.jar": {
+    "Hash": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c",
+    "Size": 2195245
+  },
+  "mods/xaeroworldmap-forge-1.20.1-1.44.2.jar": {
+    "Hash": "cc20a74887923eecf5b614ffbf5a58e6c749d98a657003bde4a77d04212dee0d",
+    "Size": 1421224
+  },
+  "shaderpacks/Solas-Shader-V3.7_1.zip": {
+    "Hash": "c8f53e66e567f2e8eacddbcc31ecbb6d77ac5f594d19423247c2a96c44d96a47",
+    "Size": 1241525
+  },
+  "shaderpacks/Solas-Shader-V3.7_1.zip.txt": {
+    "Hash": "f548824958016be5d123e258e79ebdf72a1f6c03972195daa54917ff63baeba7",
+    "Size": 424
+  },
+  "versions/version_manifest_v2.json": {
+    "Hash": "380769b566afa9e768c82e1337fa3af3052aea47c7a9fe09d2c5a96edcef2e6c",
+    "Size": 273470
+  },
+  "config/adaptive_performance_tweaks/core.toml": {
+    "Hash": "1f4f06a9929074abc045a5643d6d6644da23b823d0b7a92a0a1aab9f0b9469db",
+    "Size": 622
+  },
+  "config/adaptive_performance_tweaks/gamerules.toml": {
+    "Hash": "e0a27456ad14172319587e34f879c583b4cb9006163e1e7fb8ff0767c02ed690",
+    "Size": 1899
+  },
+  "config/adaptive_performance_tweaks/items.toml": {
+    "Hash": "c062018a27a296b29dbdbf8059b7a7c65cfade0c89a3f93e6136b330632c11ea",
+    "Size": 1091
+  },
+  "config/adaptive_performance_tweaks/player.toml": {
+    "Hash": "d42e71f7f0c5c68f3b798fd56c824084707f9a2024250fdd4b7ac6124158a021",
+    "Size": 1151
+  },
+  "config/Advancedperipherals/general.toml": {
+    "Hash": "e6f512892001847d044902a87845611bfd24f716dc5b5f2d737ee93c6bbd7a81",
+    "Size": 758
+  },
+  "config/Advancedperipherals/metaphysics.toml": {
+    "Hash": "708933b1de278e96e67050d8c589297e7cf6c7051c7c69e866068d6f150c026a",
+    "Size": 1015
+  },
+  "config/Advancedperipherals/peripherals.toml": {
+    "Hash": "811596703c6175ba918654ea81df0151e179fa2544170f0f1e1add1b2b92ed8a",
+    "Size": 6239
+  },
+  "config/Advancedperipherals/world.toml": {
+    "Hash": "8c18856003f1c363e48e140ee3c2a833208d59401dab04534fd023e3b7e964b5",
+    "Size": 388
+  },
+  "config/ae2/client.json": {
+    "Hash": "eedab77c34e6cdc7b5c2f9dd352e0f6a44651fb61a269dbc071281a6aa07fa20",
+    "Size": 3173
+  },
+  "config/ae2/common.json": {
+    "Hash": "5ce57501d918f7964312267c1c48a063859f288fb16073e82702488eaa5d0336",
+    "Size": 5374
+  },
+  "config/fzzy_config/keybinds.toml": {
+    "Hash": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+    "Size": 6403
+  },
+  "config/jade/hide-blocks.json": {
+    "Hash": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b",
+    "Size": 191
+  },
+  "config/jade/hide-entities.json": {
+    "Hash": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3",
+    "Size": 325
+  },
+  "config/jade/jade.json": {
+    "Hash": "4624fc2e033829004e59a6269ccc409529d653d7cfa902e8cb3dc570daba14a2",
+    "Size": 975
+  },
+  "config/jade/plugins.json": {
+    "Hash": "3dc45b54926ad89f45082cd71bd95271e4940d9143687685189f86b24abfee67",
+    "Size": 3280
+  },
+  "config/jade/sort-order.json": {
+    "Hash": "5e8efbd4e4ad5dcff03a5ea6a310ab7be5e3b604e8a2013a5b0024cc0f8b26aa",
+    "Size": 5636
+  },
+  "config/jei/blacklist.cfg": {
+    "Hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Size": 0
+  },
+  "config/jei/ingredient-list-mod-sort-order.ini": {
+    "Hash": "219437fdd9dcfabb239d9c2a04ffb3606c785416638f1b143b498feb1869c908",
+    "Size": 120
+  },
+  "config/jei/ingredient-list-type-sort-order.ini": {
+    "Hash": "39b5426fb7faf645a83c210d457352b05f64859d4b9adb58242c113c2c8e6878",
+    "Size": 74
+  },
+  "config/jei/jei-client.ini": {
+    "Hash": "42c5f84126d0cfc47ea6f99e7f912fe131e1cc7d5af8690408ac8704bbb2bb21",
+    "Size": 8657
+  },
+  "config/jei/jei-colors.ini": {
+    "Hash": "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e",
+    "Size": 1338
+  },
+  "config/jei/jei-debug.ini": {
+    "Hash": "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b",
+    "Size": 918
+  },
+  "config/jei/jei-mod-id-format.ini": {
+    "Hash": "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3",
+    "Size": 463
+  },
+  "config/jei/recipe-category-sort-order.ini": {
+    "Hash": "872c97aceffe7ca836f115316f140aa0a5c74f58b34a815a7335df6fc28f3a03",
+    "Size": 1572
+  },
+  "config/presencefootsteps/userconfig.json": {
+    "Hash": "6cffea1c20852a079342429a0f223fcc45993a51596c4736e0fe1910c3fcba52",
+    "Size": 250
+  },
+  "config/voicechat/category-volumes.properties": {
+    "Hash": "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56",
+    "Size": 46
+  },
+  "config/voicechat/player-volumes.properties": {
+    "Hash": "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96",
+    "Size": 44
+  },
+  "config/voicechat/translations.properties": {
+    "Hash": "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1",
+    "Size": 1182
+  },
+  "config/voicechat/username-cache.json": {
+    "Hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "Size": 2
+  },
+  "config/voicechat/voicechat-client.properties": {
+    "Hash": "535a2ee52173f304d82dbc8b6eb4fcd4a56ddf5bce24043fa1c7da62839c21c5",
+    "Size": 5229
+  },
+  "config/voicechat/voicechat-server.properties": {
+    "Hash": "ca352dc14b3f2debe25758399ecad972db34e5c904da41730dec80cf8dedd369",
+    "Size": 2830
+  },
+  "config/xray/block_store.json": {
+    "Hash": "01bfc2f80f92d19df8abd4a02b8a0f4f54d92caf4ff9a7275d734eaaefa3a5e0",
+    "Size": 199230
+  },
+  "versions/1.20.1/1.20.1.jar": {
+    "Hash": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f",
+    "Size": 23028853
+  },
+  "versions/1.20.1/1.20.1.json": {
+    "Hash": "e2c110ddf230ded4a1b9e0d4fb8f178e2d53096e18c2670367bc6d53a3d69919",
+    "Size": 34974
+  },
+  "versions/1.20.1-forge-47.4.22/1.20.1-forge-47.4.22.jar": {
+    "Hash": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f",
+    "Size": 23028853
+  },
+  "versions/1.20.1-forge-47.4.22/1.20.1-forge-47.4.22.json": {
+    "Hash": "864d52a9c87ebc2b15d6fb337b3ee0edf5425fe0900900c16339df5a0f9dd92c",
+    "Size": 16629
+  },
+  "config/de/mari_023/ae2wtlib.json5": {
+    "Hash": "e9838cc6c67a746008e2c8bc88577be4c350d4f990ee5ca4861f07bce76e36ea",
+    "Size": 28
+  },
+  "config/epicfight/native/ServerCommunicationHelper.dll": {
+    "Hash": "88dc3d72269035c6fc4a0d7daaad4eb4d052786c788c37723a3bb6cac38619ec",
+    "Size": 233472
+  },
+  "config/xaero/lib/client.cfg": {
+    "Hash": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+    "Size": 26
+  },
+  "config/xaero/lib/common.cfg": {
+    "Hash": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+    "Size": 236
+  },
+  "config/xaero/minimap/client.cfg": {
+    "Hash": "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f",
+    "Size": 235
+  },
+  "config/xaero/minimap/common.cfg": {
+    "Hash": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0",
+    "Size": 147
+  },
+  "config/xaero/minimap/default_radar_categories_client.json": {
+    "Hash": "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8",
+    "Size": 5531
+  },
+  "config/xaero/minimap/default_radar_categories_server.json": {
+    "Hash": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd",
+    "Size": 4597
+  },
+  "config/xaero/world-map/client.cfg": {
+    "Hash": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d",
+    "Size": 521
+  },
+  "config/xaero/world-map/common.cfg": {
+    "Hash": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
+    "Size": 141
+  },
+  "versions/1.20.1-forge-47.4.22/natives/glfw.dll": {
+    "Hash": "f61949c469c54a5f4e5a8e1668255b919ee1237f1e568acf4127dda0abcdc9a8",
+    "Size": 365568
+  },
+  "versions/1.20.1-forge-47.4.22/natives/jemalloc.dll": {
+    "Hash": "1ad286d44900517227a3dbcf6b3626af2117a624e6bd684cf8fbd2cc50619817",
+    "Size": 281600
+  },
+  "versions/1.20.1-forge-47.4.22/natives/jna5383116992745386093.dll": {
+    "Hash": "cf8e552ee05cb0e872797ecffe0f9d3dc67e513748f3cd957f79e0f2f3d66ac2",
+    "Size": 235008
+  },
+  "versions/1.20.1-forge-47.4.22/natives/jna5383116992745386093.dll.x": {
+    "Hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Size": 0
+  },
+  "versions/1.20.1-forge-47.4.22/natives/lwjgl.dll": {
+    "Hash": "1cbc8a197aea7eee710735a57a8cae6c0953ad1fe2cb6e17c2e5afebeb93b5ec",
+    "Size": 457216
+  },
+  "versions/1.20.1-forge-47.4.22/natives/lwjgl_opengl.dll": {
+    "Hash": "8c65468929fbe35b967a7daedf6e5e7fda2f25f5f0b14465e21cdf705ddd92a9",
+    "Size": 362496
+  },
+  "versions/1.20.1-forge-47.4.22/natives/lwjgl_stb.dll": {
+    "Hash": "8e068d00eb284423ce6e3019925f520a7c5638c6d7254312762840c5e3e29a2f",
+    "Size": 506368
+  },
+  "config/xaero/lib/profiles/default.cfg": {
+    "Hash": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+    "Size": 121
+  },
+  "config/xaero/lib/server_profiles/default.cfg": {
+    "Hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+    "Size": 75
+  },
+  "config/xaero/minimap/profiles/default.cfg": {
+    "Hash": "10933106da99eb0d27794ea8ebd1b0e4f1e5bc854550712658ed2a966c51f4ae",
+    "Size": 3913
+  },
+  "config/xaero/minimap/server_profiles/default.cfg": {
+    "Hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+    "Size": 75
+  },
+  "config/xaero/world-map/profiles/default.cfg": {
+    "Hash": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
+    "Size": 1619
+  },
+  "config/xaero/world-map/server_profiles/default.cfg": {
+    "Hash": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+    "Size": 75
+  },
+  "libraries/commons-beanutils/commons-beanutils/1.9.3/commons-beanutils-1.9.3.jar": {
+    "Hash": "c058e39c7c64203d3a448f3adb588cb03d6378ed808485618f26e137f29dae73",
+    "Size": 246174
+  },
+  "libraries/commons-codec/commons-codec/1.10/commons-codec-1.10.jar": {
+    "Hash": "4241dfa94e711d435f29a4604a3e2de5c4aa3c165e23bd066be6fc1fc4309569",
+    "Size": 284184
+  },
+  "libraries/commons-codec/commons-codec/1.15/commons-codec-1.15.jar": {
+    "Hash": "b3e9f6d63a790109bf0d056611fbed1cf69055826defeb9894a71369d246ed63",
+    "Size": 353793
+  },
+  "libraries/commons-codec/commons-codec/1.16.0/commons-codec-1.16.0.jar": {
+    "Hash": "56595fb20b0b85bc91d0d503dad50bb7f1b9afc0eed5dffa6cbb25929000484d",
+    "Size": 360738
+  },
+  "libraries/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.jar": {
+    "Hash": "f9f6cb103f2ddc3c99a9d80ada2ae7bf0685111fd6bffccb72033d1da4e6ff23",
+    "Size": 372687
+  },
+  "libraries/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar": {
+    "Hash": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f",
+    "Size": 374716
+  },
+  "libraries/commons-codec/commons-codec/1.22.0/commons-codec-1.22.0.jar": {
+    "Hash": "d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4",
+    "Size": 420480
+  },
+  "libraries/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar": {
+    "Hash": "eeeae917917144a68a741d4c0dff66aa5c5c5fd85593ff217bced3fc8ca783b8",
+    "Size": 588337
+  },
+  "libraries/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar": {
+    "Hash": "961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908",
+    "Size": 327135
+  },
+  "libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar": {
+    "Hash": "a58af12ee1b68cfd2ebb0c27caef164f084381a00ec81a48cc275fd7ea54e154",
+    "Size": 501218
+  },
+  "libraries/commons-io/commons-io/2.17.0/commons-io-2.17.0.jar": {
+    "Hash": "4aa4ca48f3dfd30b78220b7881d8cb93eac4093ec94361b6befa9487998a550b",
+    "Size": 515978
+  },
+  "libraries/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar": {
+    "Hash": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72",
+    "Size": 563971
+  },
+  "libraries/commons-io/commons-io/2.4/commons-io-2.4.jar": {
+    "Hash": "cc6a41dc3eaacc9e440a6bd0d2890b20d36b4ee408fe2d67122f328bb6e01581",
+    "Size": 185140
+  },
+  "libraries/commons-io/commons-io/2.5/commons-io-2.5.jar": {
+    "Hash": "a10418348d234968600ccb1d988efcbbd08716e1d96936ccc1880e7d22513474",
+    "Size": 208700
+  },
+  "libraries/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar": {
+    "Hash": "70903f6fc82e9908c8da9f20443f61d90f0870a312642991fe8462a0b9391784",
+    "Size": 62050
+  },
+  "libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar": {
+    "Hash": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636",
+    "Size": 61829
+  },
+  "libraries/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar": {
+    "Hash": "bc2dfe32f1ef06509e6a065144c1adf7b420eabf11a87f30bd127f8faa332016",
+    "Size": 73721
+  },
+  "libraries/optifine/launchwrapper-of/2.3/launchwrapper-of-2.3.jar": {
+    "Hash": "68a2583680175c82da53aab14e336c3e9e1511f0e5920bdeaf459d1be6ef1915",
+    "Size": 15930
+  },
+  "libraries/optifine/OptiFine/1.18_HD_U_H3_pre7/OptiFine-1.18_HD_U_H3_pre7.jar": {
+    "Hash": "46540f37f29dece4ccfeea85d7263f3a4a33f6f40b4a39af46c64f80683003b2",
+    "Size": 5980185
+  },
+  "libraries/optifine/OptiFine/1.20.1_HD_U_I6_pre6/OptiFine-1.20.1_HD_U_I6_pre6.jar": {
+    "Hash": "8b7c4f10f64620cb694d0d8b46912d2eab186538eebda7f127901bd513d75163",
+    "Size": 7145056
+  },
+  "libraries/optifine/OptiFine/1.21.10_HD_U_J7_pre10/OptiFine-1.21.10_HD_U_J7_pre10.jar": {
+    "Hash": "da40bd1f29fdd553e68fcf6a4e0450f088fdc8488c30ed3b0ffd4408152a8ed0",
+    "Size": 7780811
+  },
+  "libraries/optifine/OptiFine/1.21.10_HD_U_J7_pre11/OptiFine-1.21.10_HD_U_J7_pre11.jar": {
+    "Hash": "bf845cfc6a387b0cc879512caefa86039fd5ca9e37aa6828a1967577ae96b6d7",
+    "Size": 7805444
+  },
+  "libraries/optifine/OptiFine/1.21.11_HD_U_J9_pre1/OptiFine-1.21.11_HD_U_J9_pre1.jar": {
+    "Hash": "2cc4c88fdd784e6e2b318252f0da65e4e0b67b6e66f9a9e5366fa8ca8e3128ad",
+    "Size": 7925575
+  },
+  "libraries/optifine/OptiFine/1.21.1_HD_U_J1/OptiFine-1.21.1_HD_U_J1.jar": {
+    "Hash": "9dc18cd7f3a1ecef4b022d592c183f48ce1d4354a43ba72283bd089f183d5a0b",
+    "Size": 6818782
+  },
+  "libraries/optifine/OptiFine/OptiFine-1.16.5_HD_U_G8_pre2/OptiFine-OptiFine-1.16.5_HD_U_G8_pre2.jar": {
+    "Hash": "fc39d166b3aa55eb616ae79f297c22baea557c10c2437373d3127899ce0352ed",
+    "Size": 5400622
+  },
+  "libraries/optifine/OptiFine/OptiFine-1.18_HD_U_H3/OptiFine-OptiFine-1.18_HD_U_H3.jar": {
+    "Hash": "6c293798b093299b99edbf7c0ad8ca7222f7f924539300ff61fd6a4d75daaae9",
+    "Size": 5987288
+  },
+  "libraries/oshi-project/oshi-core/1.1/oshi-core-1.1.jar": {
+    "Hash": "27901e5d4d60d3502571d5e6358fc89e3fcf874138b69d495d139bcc3e169404",
+    "Size": 30973
+  },
+  "libraries/trove/trove/1.0.2/trove-1.0.2.jar": {
+    "Hash": "ad68a86cfd0255a2bc0525ce11ec49640caea7e34ff91eb89c3193dcccd77f05",
+    "Size": 361155
+  },
+  "libraries/v1/objects/0c3ec587af28e5a785c0b4a7b8a30f9a8f78f838/client.jar": {
+    "Hash": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f",
+    "Size": 23028853
+  },
+  "libraries/v1/objects/2dc72797acbc1b63fc16a11c4ac393605f453754/client.jar": {
+    "Hash": "40896ee9f1e2bec3c934daac7e93d41e9e3d9c2f8ae0ca366d52ffbfd1afa290",
+    "Size": 39193383
+  },
+  "libraries/v1/objects/2e9a3e3107cca00d6bc9c97bf7d149cae163ef21/client.jar": {
+    "Hash": "1d09e3639644b6b2254499469d0765cc005a286d19f3fa595b0ed8fb07971ec7",
+    "Size": 20259661
+  },
+  "libraries/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar": {
+    "Hash": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+    "Size": 26836906
+  },
+  "libraries/v1/objects/37fd3c903861eeff3bc24b71eed48f828b5269c8/client.jar": {
+    "Hash": "00b5ebbc33e95ea88c1ab80601599c9827e9aa861d93ccc2cfcbbfd996e86263",
+    "Size": 17547153
+  },
+  "libraries/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar": {
+    "Hash": "1473c9489ac50fda3c435049a76a70d61a10b8610db27f5ba9d8756b686cd3bd",
+    "Size": 31152600
+  },
+  "libraries/v1/objects/d3bdf582a7fa723ce199f3665588dcfe6bf9aca8/client.jar": {
+    "Hash": "e65ca028bc58da12bf8413066c90ecd4d48c94fb351d9bbd22ecdff5c87f9482",
+    "Size": 30592168
+  },
+  "libraries/v1/objects/d49eb6caed53d23927648c97451503442f9e26fd/client.jar": {
+    "Hash": "381e090ef22584526113bcccf26ae38a310a22094d14c2d0dec72b71fdf65aaa",
+    "Size": 20038427
+  },
+  "config/jei/world/server/SHOW_GLOW_587dd48f/lookupHistory.ini": {
+    "Hash": "8632901c24d7606a188013e4bb25b7201d5ffea92e06bf7f5c87e573cf07127d",
+    "Size": 550
+  },
+  "config/jei/world/server/_______Minecraft_587dd48f/bookmarks.ini": {
+    "Hash": "589604f0262660193f585cbe081fafb09b17beb050e68f8eab21c70cb4250ec0",
+    "Size": 892
+  },
+  "config/jei/world/server/_______Minecraft_587dd48f/lookupHistory.ini": {
+    "Hash": "ed66997690cec4ce48b2a5f4a46414d3db9579c78b221398e6ddf73dbff5e366",
+    "Size": 3282
+  },
+  "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json": {
+    "Hash": "01cf8f7e47293b0c85cc093adc701a9e44e02792a2f6dc5ee5814412bd170ba8",
+    "Size": 5531
+  },
+  "config/xaero/minimap/profiles/info_display_config/default.cfg.txt": {
+    "Hash": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6",
+    "Size": 684
+  },
+  "libraries/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar": {
+    "Hash": "c50bc998cd1a6c689f8644b51c206217bf2da09d5b949e777490a60290cc3a0d",
+    "Size": 325945
+  },
+  "libraries/com/mojang/authlib/2.1.28/authlib-2.1.28.jar": {
+    "Hash": "bae2283ec6afde9806142cd877b786123143ae50686fdd138ddb281b3de81d59",
+    "Size": 76328
+  },
+  "libraries/com/mojang/authlib/3.2.38/authlib-3.2.38.jar": {
+    "Hash": "a809be2b1788cb681c0990cfdf6a37ceb030bbea3c541852d9b3c9709a4e43fd",
+    "Size": 102196
+  },
+  "libraries/com/mojang/authlib/3.3.39/authlib-3.3.39.jar": {
+    "Hash": "21132e3bde5eeac556437da9580221931bb00dbf350b453f100526c9aa232fee",
+    "Size": 98740
+  },
+  "libraries/com/mojang/authlib/4.0.43/authlib-4.0.43.jar": {
+    "Hash": "697043d19e0b84b04f011dbec1bec3d80c04d8c468e7e4c6b221c0183bc1c0ef",
+    "Size": 121766
+  },
+  "libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar": {
+    "Hash": "319ea7b53b5e52f62ad3e2b81e9db7f0751240edac548bd74f5f19e35dc21a3b",
+    "Size": 115242
+  },
+  "libraries/com/mojang/authlib/7.0.61/authlib-7.0.61.jar": {
+    "Hash": "09a152617bd23c86bf59db1f9ba82ede23ec8f691a824d6c5dec4f0175f82aa4",
+    "Size": 116084
+  },
+  "libraries/com/mojang/authlib/9.0.75/authlib-9.0.75.jar": {
+    "Hash": "1f77e70240548b9cd233da0e12938bbbe5597ac9e94f6c6b07577faf1461a951",
+    "Size": 145285
+  },
+  "libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar": {
+    "Hash": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+    "Size": 964
+  },
+  "libraries/com/mojang/blocklist/1.0.6/blocklist-1.0.6.jar": {
+    "Hash": "99432eb3d01a05d6d0f1bcf2215bbc624e5e55dba06cfbe31aadb49088d2ff13",
+    "Size": 964
+  },
+  "libraries/com/mojang/brigadier/1.0.17/brigadier-1.0.17.jar": {
+    "Hash": "296b69b63f3d2a2092bf94fa12add4deb89e7d1f977157f7ee1b6b6d0fd52a58",
+    "Size": 77392
+  },
+  "libraries/com/mojang/brigadier/1.0.18/brigadier-1.0.18.jar": {
+    "Hash": "edc4926aa4b49010f6e7ac46efd623fb38f9517344d26f6251d79a26a9738c0b",
+    "Size": 77116
+  },
+  "libraries/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar": {
+    "Hash": "cf65afa612fffbe4dc976115dac0312f48b9c84b3ddaf58bec8018a9454440d7",
+    "Size": 77121
+  },
+  "libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar": {
+    "Hash": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75",
+    "Size": 80082
+  },
+  "libraries/com/mojang/datafixerupper/10.0.21/datafixerupper-10.0.21.jar": {
+    "Hash": "3547cb1da8993fb7ebd42494d0e78997d2cfbe90c421f5efd022863e6909941e",
+    "Size": 753612
+  },
+  "libraries/com/mojang/datafixerupper/4.0.26/datafixerupper-4.0.26.jar": {
+    "Hash": "58fcc65cf4bde25a70073e574a15cff790df176920dd219291d5649f24417316",
+    "Size": 673183
+  },
+  "libraries/com/mojang/datafixerupper/4.1.27/datafixerupper-4.1.27.jar": {
+    "Hash": "fef342ed9e0bc30de8bd900559e719eac3585ee10c2961a4ebf19fc49a83054f",
+    "Size": 672957
+  },
+  "libraries/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar": {
+    "Hash": "6e38e9fc5404be7e45189aa14ca6058bc85df20d6760a212b6d48e666abf0fef",
+    "Size": 689960
+  },
+  "libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar": {
+    "Hash": "ffc138bc2596c291781b0d5e211ccac51f0f2345f27fc2742f335cedf7e2870d",
+    "Size": 724313
+  },
+  "libraries/com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar": {
+    "Hash": "9653a39cf5c4853cc98628d902dcb23ffeb2755122ecc563bde38c8f60c0b61e",
+    "Size": 731440
+  },
+  "libraries/com/mojang/javabridge/1.0.22/javabridge-1.0.22.jar": {
+    "Hash": "43fa389f9e18de2bd8fe8bdf924b094153f5f3ba748e84c3052b4f85627fdc0c",
+    "Size": 5111
+  },
+  "libraries/com/mojang/javabridge/1.2.24/javabridge-1.2.24.jar": {
+    "Hash": "b5f8871a1799b36e27a5f2ad8a4b47db39210031c967b794707b92e9e3f8598e",
+    "Size": 6053
+  },
+  "libraries/com/mojang/jtracy/1.0.36/jtracy-1.0.36-natives-windows.jar": {
+    "Hash": "ac7e3fa5a6bd8fcd3973a977130e149acad16dacd480f29bb62e117ac50b7d64",
+    "Size": 47599
+  },
+  "libraries/com/mojang/jtracy/1.0.36/jtracy-1.0.36.jar": {
+    "Hash": "9c92b24db9be79f1c3631e0c39ab81d57c9dbb877e64bdffacd61a28f995afbc",
+    "Size": 12876
+  },
+  "libraries/com/mojang/jtracy/1.0.37/jtracy-1.0.37-natives-windows.jar": {
+    "Hash": "219c2aab0f1453901df8cd39886659dc5159a9c1139264c14f06baebf49b9730",
+    "Size": 46763
+  },
+  "libraries/com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar": {
+    "Hash": "8bb68d0b65e8eceb92de2bd1d9e1443a8c9a9dd1b5818a5e54870b0f8253672a",
+    "Size": 12876
+  },
+  "libraries/com/mojang/logging/1.0.0/logging-1.0.0.jar": {
+    "Hash": "b2f5d129244f7a90973623cb683becfccd0e23b2ac3adec028f259f27b0a5400",
+    "Size": 15343
+  },
+  "libraries/com/mojang/logging/1.1.1/logging-1.1.1.jar": {
+    "Hash": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
+    "Size": 15343
+  },
+  "libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar": {
+    "Hash": "3dc3190204bac5f4184d8405bfe1f724f73a6a15a0d3f36ec7f69e6872c1a76c",
+    "Size": 15343
+  },
+  "libraries/com/mojang/logging/1.5.10/logging-1.5.10.jar": {
+    "Hash": "de3031f2420d649b9a4152e4e160d50b87ce6e7b4d68163caf2b5ebbaf391f7e",
+    "Size": 19800
+  },
+  "libraries/com/mojang/logging/1.6.11/logging-1.6.11.jar": {
+    "Hash": "5d803eb7348a27468c6172daef2f0d77260dd63cde377ebfa73e36789ae8fcee",
+    "Size": 20706
+  },
+  "libraries/com/mojang/logging/1.7.12/logging-1.7.12.jar": {
+    "Hash": "3c7ac9742fa98c773275379eb1046c048b5d2ee989152a8c69e7ba696c3f8538",
+    "Size": 19540
+  },
+  "libraries/com/mojang/patchy/1.3.9/patchy-1.3.9.jar": {
+    "Hash": "79f5a9d8c788489d3375cb77cc826a905e261e50d23f31b94c2d5f2b92ad3dc6",
+    "Size": 23581
+  },
+  "libraries/com/mojang/patchy/2.1.6/patchy-2.1.6.jar": {
+    "Hash": "302c68c244f0f8c13e186f9201030b21fc99c302f30e41d4ed8e8d31276faf1f",
+    "Size": 10090
+  },
+  "libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar": {
+    "Hash": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+    "Size": 4439
+  },
+  "libraries/com/mojang/text2speech/1.11.3/text2speech-1.11.3-natives-windows.jar": {
+    "Hash": "56a8b2d626821b9941a3e41ce6b163120d22c08c3725544100cf0375a996d9bc",
+    "Size": 81379
+  },
+  "libraries/com/mojang/text2speech/1.11.3/text2speech-1.11.3.jar": {
+    "Hash": "7db3cfa0ca877dd08ea3336138f91f47eb93528bf04703eb8fa478e2da97ef66",
+    "Size": 13164
+  },
+  "libraries/com/mojang/text2speech/1.12.4/text2speech-1.12.4-natives-windows.jar": {
+    "Hash": "3b93c2cd5dd53255a23f84eea3f128f50c7e19fd06547dba35c1f2b14d25d25c",
+    "Size": 81379
+  },
+  "libraries/com/mojang/text2speech/1.12.4/text2speech-1.12.4.jar": {
+    "Hash": "e41be3ccd9c9142409f8950b4f1762bab02c90f3e35b24187c9cdfca9e361394",
+    "Size": 12874
+  },
+  "libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar": {
+    "Hash": "c2a95b499e76fada7dd63e9b0ec797b678d411c2b0ee6f37f4dc674662bfb0af",
+    "Size": 12243
+  },
+  "libraries/com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar": {
+    "Hash": "587f08aa316ee4d6a9f39f77d3ba7d8a83425da53aa74938a1f034a4e3fc255f",
+    "Size": 13842
+  },
+  "libraries/com/mojang/text2speech/1.19.12/text2speech-1.19.12.jar": {
+    "Hash": "63769a6f662ad8943adf6be14a45e375d76a567d7ba50c2a7f1f95082c93b816",
+    "Size": 14009
+  },
+  "libraries/com/nimbusds/content-type/2.3/content-type-2.3.jar": {
+    "Hash": "60349793e006fba96b532cb0c21e10e969fe0db8d87f91c3b9eaf82ba2998895",
+    "Size": 8877
+  },
+  "libraries/com/nimbusds/lang-tag/1.7/lang-tag-1.7.jar": {
+    "Hash": "e8c1c594e2425bdbea2d860de55c69b69fc5d59454452449a0f0913c2a5b8a31",
+    "Size": 11170
+  },
+  "libraries/com/nimbusds/nimbus-jose-jwt/9.40/nimbus-jose-jwt-9.40.jar": {
+    "Hash": "77128ed53756421bf59d2fc7f31554da29ea81cad8a5345977275adb7c5254c8",
+    "Size": 810931
+  },
+  "libraries/com/nimbusds/oauth2-oidc-sdk/11.18/oauth2-oidc-sdk-11.18.jar": {
+    "Hash": "e510e8c61c603584b7a541988bb7b2e3321c2d392e4943f5e77e396d994182bc",
+    "Size": 896918
+  },
+  "libraries/com/nothome/javaxdelta/2.0.1/javaxdelta-2.0.1.jar": {
+    "Hash": "a661dfcb749053fc26eada2a0a8e619a8ead1ca9eda29e1698687aa2cdd80152",
+    "Size": 38995
+  },
+  "libraries/com/opencsv/opencsv/4.4/opencsv-4.4.jar": {
+    "Hash": "5d8969c14c7acecc318a9321d34b1289afd1bdd41c0e772667fd0a4f53e291a0",
+    "Size": 167167
+  },
+  "libraries/cpw/mods/bootstraplauncher/0.1.17/bootstraplauncher-0.1.17.jar": {
+    "Hash": "d57a076d6f6053f3b73790fd41ca8a5bd9fdce619a3073c7310d9593ed510a8a",
+    "Size": 7542
+  },
+  "libraries/cpw/mods/bootstraplauncher/1.0.0/bootstraplauncher-1.0.0.jar": {
+    "Hash": "bf09102181b8d9b03b536d3388463cc08c4044e4234d233515dae84bd39920e4",
+    "Size": 7828
+  },
+  "libraries/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar": {
+    "Hash": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+    "Size": 8284
+  },
+  "libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar": {
+    "Hash": "d3f29309140540570fd6c709509706aa8fb133c1c8aef24491688f1a3f4e1d49",
+    "Size": 11116
+  },
+  "libraries/cpw/mods/grossjava9hacks/1.3.3/grossjava9hacks-1.3.3.jar": {
+    "Hash": "0d26519cff297a911951836cf91f6c9fc831b047330e9a0f331a111f38e18bb4",
+    "Size": 2113
+  },
+  "libraries/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar": {
+    "Hash": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+    "Size": 130343
+  },
+  "libraries/cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar": {
+    "Hash": "fd9b9fc7cf043d2264ea0113eac6b258f0a71fece5b00e831bfbdf9726c78a24",
+    "Size": 116486
+  },
+  "libraries/cpw/mods/modlauncher/8.1.3/modlauncher-8.1.3.jar": {
+    "Hash": "4e0d846f75ffd0dd5042c9b1aa86b8fcc758acd27a004c259d26aebc100ffdf2",
+    "Size": 126747
+  },
+  "libraries/cpw/mods/modlauncher/9.0.7/modlauncher-9.0.7.jar": {
+    "Hash": "1cc15015960778cafb777cc08c7a6bf15b363ffdd7272bbd97ce8f84313b31e7",
+    "Size": 127169
+  },
+  "libraries/cpw/mods/modlauncher/9.1.3/modlauncher-9.1.3.jar": {
+    "Hash": "433c038b505eb37a963e810b105b96b4d073fced389c68cbe332614a6b502c76",
+    "Size": 129301
+  },
+  "libraries/cpw/mods/securejarhandler/0.9.54/securejarhandler-0.9.54.jar": {
+    "Hash": "823c9ff565c3f29013ab17d20a03e5ba178675f1f0d0a0e2b7b8355bbadb07db",
+    "Size": 79913
+  },
+  "libraries/cpw/mods/securejarhandler/1.0.8/securejarhandler-1.0.8.jar": {
+    "Hash": "69249634131934d346ba788fd099649b2b9277b002fcb612e86e43e18091f075",
+    "Size": 85028
+  },
+  "libraries/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar": {
+    "Hash": "7ec9207f47bc8847a16566b9a3b4ced8d073c49592897eb30ce2aaf643fdfcab",
+    "Size": 88749
+  },
+  "libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar": {
+    "Hash": "945c63d6deafc821616b0380c23867d9b8c2852438f8a6df72732ab933fc587d",
+    "Size": 103765
+  },
+  "libraries/de/siegmar/fastcsv/2.0.0/fastcsv-2.0.0.jar": {
+    "Hash": "665d52cb6f35ca236919be9ac81653c208628507f91d6bf13479bc11496db616",
+    "Size": 29476
+  },
+  "libraries/de/siegmar/fastcsv/2.2.2/fastcsv-2.2.2.jar": {
+    "Hash": "bfda71abcd7c2b62db498deba24c14aec0e9059a9c183477840ac1bae9c98ad2",
+    "Size": 32060
+  },
+  "libraries/io/netty/netty-all/4.1.25.Final/netty-all-4.1.25.Final.jar": {
+    "Hash": "972642d0037706485747d34ce50fd67a15f0ed3d8a781882d683824c9977bc86",
+    "Size": 3823147
+  },
+  "libraries/io/netty/netty-all/4.1.68.Final/netty-all-4.1.68.Final.jar": {
+    "Hash": "21e9d45194ee99b1415cc85463555417e494baf87c5d285877a7584328122f02",
+    "Size": 4515045
+  },
+  "libraries/io/netty/netty-buffer/4.1.118.Final/netty-buffer-4.1.118.Final.jar": {
+    "Hash": "0eea4e8666a9636a28722661d8ba5fa8564477e75fec6dd2ff3e324e361f8b3c",
+    "Size": 339045
+  },
+  "libraries/io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar": {
+    "Hash": "a7ce7f6d8c1e82b044cd56765dab4338251596416de03b1f9a05d7402429c29d",
+    "Size": 304664
+  },
+  "libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar": {
+    "Hash": "a4393f5b395486cc74d0325c9b41311abb9513ba0fd7ef8cf46e9345c3bffbea",
+    "Size": 306590
+  },
+  "libraries/io/netty/netty-buffer/4.2.15.Final/netty-buffer-4.2.15.Final.jar": {
+    "Hash": "1361fd9c9ba85b9831cf54a1b2e45ddc3ce34a768931726c099d3f5ef0efe4a3",
+    "Size": 371912
+  },
+  "libraries/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar": {
+    "Hash": "b81613c8ed22b1cc39eccf2a28bd0c1d4561fb2e5e542061617ef4ce1d228bf5",
+    "Size": 373323
+  },
+  "libraries/io/netty/netty-codec/4.1.118.Final/netty-codec-4.1.118.Final.jar": {
+    "Hash": "4abd215fd1ed7ce86509d169cc9cbede5042176c265a79b3b70602b017226c3f",
+    "Size": 355199
+  },
+  "libraries/io/netty/netty-codec/4.1.82.Final/netty-codec-4.1.82.Final.jar": {
+    "Hash": "170c0ce091c2e1cc1d952d87a6a30deb773922507bbc609b962b539f03f53407",
+    "Size": 339155
+  },
+  "libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar": {
+    "Hash": "bcc96737a0f912fcf031cf8c45ebda352a90a40437db0832caad3d5a63618b38",
+    "Size": 345274
+  },
+  "libraries/io/netty/netty-codec-base/4.2.15.Final/netty-codec-base-4.2.15.Final.jar": {
+    "Hash": "2c6d39d7270628b8cfc3166fbd7a93d595958e59c461bc32ddb383c8c91bf811",
+    "Size": 152914
+  },
+  "libraries/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar": {
+    "Hash": "6360415b7c87160afcde5e7d4946c35539b9f043e8166c91a7fff95cc6067d9f",
+    "Size": 152980
+  },
+  "libraries/io/netty/netty-codec-compression/4.2.15.Final/netty-codec-compression-4.2.15.Final.jar": {
+    "Hash": "4adaa5cdd4d2e9b50b23e4c3eff42e73de6eb40848718b3aa84cd5b454da6ce8",
+    "Size": 183091
+  },
+  "libraries/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar": {
+    "Hash": "edd53ad34991804301a46571113d8ffb4d6f67e6d874674dafbb915724275cb3",
+    "Size": 182886
+  },
+  "libraries/io/netty/netty-codec-http/4.1.118.Final/netty-codec-http-4.1.118.Final.jar": {
+    "Hash": "09822d785e9a794838031ddd5346cf419b30c036a981c2e277a062bea884174b",
+    "Size": 674362
+  },
+  "libraries/io/netty/netty-codec-http/4.2.15.Final/netty-codec-http-4.2.15.Final.jar": {
+    "Hash": "76ae57e87af37b3c4107140f50b9244b1456163a6a225510838f7c5a4458ec22",
+    "Size": 674986
+  },
+  "libraries/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar": {
+    "Hash": "2984dd38420a61c4dd68fcacc51ffc528eb46f73f7795cdafdb3a4d6fcb76862",
+    "Size": 683327
+  },
+  "libraries/io/netty/netty-common/4.1.118.Final/netty-common-4.1.118.Final.jar": {
+    "Hash": "65cce901ecf0f9d6591cc7750772614ab401a84415dc9aec9da4d046f0f9a77c",
+    "Size": 719225
+  },
+  "libraries/io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar": {
+    "Hash": "d5923db1cc68b26baf5368f1f76ec2c6100d12db8406c6de00eb6dbc08052550",
+    "Size": 653880
+  },
+  "libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar": {
+    "Hash": "a8aca0c8e9347acc75c885ecc749195d9775369aa520b9276f2d1128210a6c17",
+    "Size": 659930
+  },
+  "libraries/io/netty/netty-common/4.2.15.Final/netty-common-4.2.15.Final.jar": {
+    "Hash": "78206aa7f6d197caa926291408c01889b6b910ca0f74017d3fcbdaccf9562959",
+    "Size": 818260
+  },
+  "libraries/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar": {
+    "Hash": "2345bc0ed5843fa57aa49eba67529485c3a1d420fcf0429324c8220c7a80e9a6",
+    "Size": 789111
+  },
+  "libraries/io/netty/netty-handler/4.1.118.Final/netty-handler-4.1.118.Final.jar": {
+    "Hash": "26e3f8a5e859fd62cf3c13dc6d75e4e18879f000a5d0ad7f58f8679675d23dae",
+    "Size": 580162
+  },
+  "libraries/io/netty/netty-handler/4.1.82.Final/netty-handler-4.1.82.Final.jar": {
+    "Hash": "31015505983dc57eec491ad4873411ba51f0f3beb24d22d509336c72511019cb",
+    "Size": 538569
+  },
+  "libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar": {
+    "Hash": "bd4771d19149cbc9c7464ed2d58035d79cdfed7adb59d38718b0d8e7a3dcc2de",
+    "Size": 560040
+  },
+  "libraries/io/netty/netty-handler/4.2.15.Final/netty-handler-4.2.15.Final.jar": {
+    "Hash": "99b59e4bea72220d2aed52df8baf37d97431b06ade0b135226cdf73168975eab",
+    "Size": 586442
+  },
+  "libraries/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar": {
+    "Hash": "21d063409c12dbcec46d380c8856a0f7b6a5b68bb5f1d005eb065b4d64146cb3",
+    "Size": 581349
+  },
+  "libraries/io/netty/netty-resolver/4.1.118.Final/netty-resolver-4.1.118.Final.jar": {
+    "Hash": "3170c225972c18b6850d28add60db15bb28d83c4e3d5b686ca220e0bd7273c8a",
+    "Size": 37842
+  },
+  "libraries/io/netty/netty-resolver/4.1.82.Final/netty-resolver-4.1.82.Final.jar": {
+    "Hash": "4cfeba7ec535964a35722178aeecc87ec186dba0203d04389a850e8e62575383",
+    "Size": 37776
+  },
+  "libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar": {
+    "Hash": "38a018c6d9fb2cb11b72881354782b45080bbd20b9a0ad6cde28b80d431ed0b1",
+    "Size": 37792
+  },
+  "libraries/io/netty/netty-resolver/4.2.15.Final/netty-resolver-4.2.15.Final.jar": {
+    "Hash": "24318497f2a3a645964fed418f48879ba11365cab8e1f8d66c47fa7da15ef19a",
+    "Size": 32977
+  },
+  "libraries/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar": {
+    "Hash": "7e4d569867e6c08437fb21a220ea01c294b0e38f01149b683c895a1bcd928438",
+    "Size": 38454
+  },
+  "libraries/io/netty/netty-transport/4.1.118.Final/netty-transport-4.1.118.Final.jar": {
+    "Hash": "ab3751e717daef9c8d91e4d74728a48730bd8530b72e2466b222b2ea3fb07db9",
+    "Size": 521428
+  },
+  "libraries/io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.jar": {
+    "Hash": "c210069be4ab4120f5ac7cb5e4a126d3a007e78a64fd44c9971220e013dbaef1",
+    "Size": 485752
+  },
+  "libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar": {
+    "Hash": "197fd2d6c6b4afe677d9e95bf2e36b49a0bcabdfce0583683fb73f29a3f5a407",
+    "Size": 489624
+  },
+  "libraries/io/netty/netty-transport/4.2.15.Final/netty-transport-4.2.15.Final.jar": {
+    "Hash": "9fb671e96651066cf1a28dad3f1382c7c99df5b8326d4a214d9a375b311f8dc1",
+    "Size": 549606
+  },
+  "libraries/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar": {
+    "Hash": "aadc6fb05c14fb789368ca3f854721549c72f6c0d81798bbccf9de1bb716892b",
+    "Size": 562559
+  },
+  "libraries/io/netty/netty-transport-classes-epoll/4.1.118.Final/netty-transport-classes-epoll-4.1.118.Final.jar": {
+    "Hash": "bd86e6d41e1f6053f9577931655236259778ab045646e1e6ab04150f070864f3",
+    "Size": 147621
+  },
+  "libraries/io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.jar": {
+    "Hash": "73f827fca18870959b9581c6875130576e5de684cfb4e6f346f8c1c266840ba3",
+    "Size": 142066
+  },
+  "libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar": {
+    "Hash": "ee65fa17fe65f18fd22269f92bddad85bfb3a263cf65eba01e116a2f30b86ff5",
+    "Size": 147139
+  },
+  "libraries/io/netty/netty-transport-classes-epoll/4.2.15.Final/netty-transport-classes-epoll-4.2.15.Final.jar": {
+    "Hash": "be509407fd71a4b83378567c613420db544d659bb522df7b253a1dbe8ca297fe",
+    "Size": 159908
+  },
+  "libraries/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar": {
+    "Hash": "4492948e6a7694398e5197cf15ed2e21d6662a739d010ae666fa276e7222853c",
+    "Size": 156228
+  },
+  "libraries/io/netty/netty-transport-classes-kqueue/4.2.15.Final/netty-transport-classes-kqueue-4.2.15.Final.jar": {
+    "Hash": "2a15e2213a1fe49e73b4bb39bc746e7196dba8c1b182bc0d21a719a4d1be2c00",
+    "Size": 116801
+  },
+  "libraries/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar": {
+    "Hash": "a3eb1c94ae1a6be9e1d1ec52c3f5c510a75b04b8ef1ea86b7e77b3f1287ae3cc",
+    "Size": 117794
+  },
+  "libraries/io/netty/netty-transport-native-unix-common/4.1.118.Final/netty-transport-native-unix-common-4.1.118.Final.jar": {
+    "Hash": "69b16793d7b41ea76a762bd2bd144fc4f7c39c156a7a59ebf69baeb560fb10b7",
+    "Size": 44157
+  },
+  "libraries/io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.jar": {
+    "Hash": "1096f16527a51dd5f44ced90636110a429cc7359a9a8a91db25000b747793429",
+    "Size": 43684
+  },
+  "libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar": {
+    "Hash": "412fe140257c2dda5a5e15bee911298bd61928d03ee6be4db588e82c196c5dc6",
+    "Size": 43897
+  },
+  "libraries/io/netty/netty-transport-native-unix-common/4.2.15.Final/netty-transport-native-unix-common-4.2.15.Final.jar": {
+    "Hash": "b9ea9fc5ad5eba04e99afdff75b2eb97b5ddfb2ad772e2f2ef5d8f277f3cbd76",
+    "Size": 46876
+  },
+  "libraries/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar": {
+    "Hash": "736703b3f6d127e182f5be888b6e15732b0c08d6634e00725352a6a9d19974b2",
+    "Size": 46861
+  },
+  "libraries/net/fabricmc/fabric-loader/0.19.2/fabric-loader-0.19.2.jar": {
+    "Hash": "1b91025ac6b5253a49aabb22f658b5eed9fbba6dc88eb0e4a9364c7b2d1d1865",
+    "Size": 1968930
+  },
+  "libraries/net/fabricmc/intermediary/1.21.10/intermediary-1.21.10.jar": {
+    "Hash": "d11ecd24a935d06d5d84de6cea0680248f4fdb0af01c6356537f654d30b179d3",
+    "Size": 778652
+  },
+  "libraries/net/fabricmc/sponge-mixin/0.15.2\u002Bmixin.0.8.7/sponge-mixin-0.15.2\u002Bmixin.0.8.7.jar": {
+    "Hash": "1d45cfe3ae4a2eab38dc74276803748cf799088986260d6d912e50ddb35d15c5",
+    "Size": 1494751
+  },
+  "libraries/net/fabricmc/sponge-mixin/0.17.2\u002Bmixin.0.8.7/sponge-mixin-0.17.2\u002Bmixin.0.8.7.jar": {
+    "Hash": "95cef6aebd9da1559cf9c4624eafae2ce1242d0167e3587d5d62c488e45b6999",
+    "Size": 1540039
+  },
+  "libraries/net/jodah/typetools/0.6.3/typetools-0.6.3.jar": {
+    "Hash": "408300867804be05d1083cc0287dd3a21295a9e76090e288013ba5a4182dc96d",
+    "Size": 18281
+  },
+  "libraries/net/jodah/typetools/0.8.3/typetools-0.8.3.jar": {
+    "Hash": "f853e21f7de6bd192f0ce09e64a6c8b0e154c9cf9f34e62f08d5e26f73ce3b19",
+    "Size": 15425
+  },
+  "libraries/net/md-5/SpecialSource/1.11.0/SpecialSource-1.11.0.jar": {
+    "Hash": "a47cd9a3db46a0cc3b769bd19a2a91d4ad0e9d019153d186f099bbaf5db16445",
+    "Size": 88737
+  },
+  "libraries/net/minecraft/client/1.16.5-20210115.111550/client-1.16.5-20210115.111550-extra.jar": {
+    "Hash": "9dabcadc60eead86895035eab3ff66ad77afd3a8d9a9f8eb3068ae886526e86f",
+    "Size": 8428369
+  },
+  "libraries/net/minecraft/client/1.16.5-20210115.111550/client-1.16.5-20210115.111550-slim.jar": {
+    "Hash": "899ee33c7f9f3ef7093ad2d9f962b649d5e3de057906937f3678e276846cce54",
+    "Size": 9118806
+  },
+  "libraries/net/minecraft/client/1.16.5-20210115.111550/client-1.16.5-20210115.111550-srg.jar": {
+    "Hash": "adff5e4b0aa52f65be15867aba74faedbb64c9ef3ba129921d12627605ffd434",
+    "Size": 11352644
+  },
+  "libraries/net/minecraft/client/1.18-20211130.085255/client-1.18-20211130.085255-extra.jar": {
+    "Hash": "43902fcc39f8e8875a30c38deb07d962e8d075ecf9676e1e699bc0841eadf66a",
+    "Size": 9314757
+  },
+  "libraries/net/minecraft/client/1.18-20211130.085255/client-1.18-20211130.085255-mappings.txt": {
+    "Hash": "b4c7d514328050fa09ac04818d21e4be0b58e75c6b0847e56ce09f6637b8877b",
+    "Size": 6610979
+  },
+  "libraries/net/minecraft/client/1.18-20211130.085255/client-1.18-20211130.085255-slim.jar": {
+    "Hash": "8b601bbbebf80802b79bf8853c57b261474e75e03249dc74434030ecf9727b15",
+    "Size": 10723692
+  },
+  "libraries/net/minecraft/client/1.18-20211130.085255/client-1.18-20211130.085255-srg.jar": {
+    "Hash": "256e004b3367d661c66e51154768e5d6c4c9aa1c6d4af8d2f7b1a23901a6e238",
+    "Size": 15891288
+  },
+  "libraries/net/minecraft/client/1.18.2-20220404.173914/client-1.18.2-20220404.173914-extra.jar": {
+    "Hash": "e81c6178dc7401468bff77e38c5ff256b14c1b014f986c182f6ee829585d8bc3",
+    "Size": 9349972
+  },
+  "libraries/net/minecraft/client/1.18.2-20220404.173914/client-1.18.2-20220404.173914-mappings.txt": {
+    "Hash": "a2aa6ee1030bfef79e9b2e08e79de1637fdd7ecb5bf8891cf2e9a4b186042543",
+    "Size": 6716693
+  },
+  "libraries/net/minecraft/client/1.18.2-20220404.173914/client-1.18.2-20220404.173914-slim.jar": {
+    "Hash": "295a08e25089490a03ff8e5f1ba6997e9711c7e75174154de3d2758d4f7dc458",
+    "Size": 10909711
+  },
+  "libraries/net/minecraft/client/1.18.2-20220404.173914/client-1.18.2-20220404.173914-srg.jar": {
+    "Hash": "c6cb2530269663ed0d4b9b53815abc521e26b4cc895aef58257763e1ae87a12f",
+    "Size": 13796791
+  },
+  "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar": {
+    "Hash": "f43d1ac034a8907edab190a17501fd4ca2b0af107d4231da364eeca8ab5ee317",
+    "Size": 10436626
+  },
+  "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-mappings.txt": {
+    "Hash": "67bfc33ef0c7103f002d6ac134f8eddd3d67e2ce45d266e83816d1a2e2c9b01d",
+    "Size": 8001795
+  },
+  "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar": {
+    "Hash": "b554e0780b332f4269b4f05586b19987a62cb3bd7917a8ef9c4c0bc92b642a8e",
+    "Size": 12592249
+  },
+  "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar": {
+    "Hash": "e2e940fe7ca0a9fba5a5c11ad2cf3e2f7df91bbf51d12af22cdde7af18adc344",
+    "Size": 18842082
+  },
+  "libraries/net/minecraft/client/1.21.1/client-1.21.1-mappings.tsrg": {
+    "Hash": "5f1490283f59df37b1e0ee536bf3bc3bdc5be88b7f7454f62a155ef316004dfc",
+    "Size": 6701242
+  },
+  "libraries/net/minecraft/client/1.21.1/client-1.21.1-official.jar": {
+    "Hash": "c92f9b0826c9d4d3c1933ccf417d045467ffd113f9bddfb4b2faefb64b92075d",
+    "Size": 27678644
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar": {
+    "Hash": "fd02f80f4eec9dfaa1714cb62595d013cbac03d52d19dd0623d1922b999c40b7",
+    "Size": 12372293
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar.cache": {
+    "Hash": "0bb7f64bf320554c5e049e8053f5852e794f265cedfdeffa7019115dcaec9b7e",
+    "Size": 142
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt": {
+    "Hash": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec",
+    "Size": 9598610
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar": {
+    "Hash": "93224371dda52351038d0957e392729e692dce031f55ae29ea4b47d909433a5c",
+    "Size": 14464635
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar.cache": {
+    "Hash": "f1720f546fb6ac1bc213573a80ec3ae8396849e62b0756e809cde4a0e12d6c03",
+    "Size": 142
+  },
+  "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar": {
+    "Hash": "a649bd3ce77f122d0f83ae1b37b4b303e662470f928b9bee5fbc76580805ffd4",
+    "Size": 18725656
+  },
+  "libraries/net/minecraft/client/1.21.10/client-1.21.10-mappings.tsrg": {
+    "Hash": "750a91f2ccc99e7950db35d3012654497416e688d7c53839888bdbd6c0a6486c",
+    "Size": 8105389
+  },
+  "libraries/net/minecraft/client/1.21.10/client-1.21.10-official.jar": {
+    "Hash": "93ea6e9a4b6137dc0215133b67a5e302e426ae306df0622c58303c2426d04be7",
+    "Size": 31595074
+  },
+  "libraries/net/minecraft/client/1.21.11/client-1.21.11-mappings.tsrg": {
+    "Hash": "0616875bceae6c610cc585aeddd4212a7d5431d57636450aaf5088f2247350fa",
+    "Size": 8288387
+  },
+  "libraries/net/minecraft/client/1.21.11/client-1.21.11-official.jar": {
+    "Hash": "ba8ae6c8cdcb8678e09b1b611c135e08b0eac833bc4b7e5d0e1b64af40e2a2ea",
+    "Size": 32228566
+  },
+  "libraries/net/minecraftforge/accesstransformers/3.0.1/accesstransformers-3.0.1.jar": {
+    "Hash": "dcbbf5490aa2eb434870e7ebbd1eaa251a1e1c58e95f73cf01acb030d2a0be63",
+    "Size": 76586
+  },
+  "libraries/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar": {
+    "Hash": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+    "Size": 77756
+  },
+  "libraries/net/minecraftforge/accesstransformers/8.2.2/accesstransformers-8.2.2.jar": {
+    "Hash": "98fb8323a249f529215d27d312fc2c4bd934eb74617771f9a0887906e2f3c456",
+    "Size": 39770
+  },
+  "libraries/net/minecraftforge/binarypatcher/1.1.1/binarypatcher-1.1.1.jar": {
+    "Hash": "e6e85e0b78179d0683751f671e7dc8aee68668883c1b50a2036813a377868177",
+    "Size": 21892
+  },
+  "libraries/net/minecraftforge/bootstrap/2.1.8/bootstrap-2.1.8.jar": {
+    "Hash": "6b0641339bc8872c4eb6978e302935d74fcc93871e3ea2b1b81f03fb3b16e708",
+    "Size": 11124
+  },
+  "libraries/net/minecraftforge/bootstrap-api/2.1.8/bootstrap-api-2.1.8.jar": {
+    "Hash": "b9b5b5b3b441a42920eeaf181395e858642874f09f64cd7f9e4a0cd7a34b8938",
+    "Size": 2059
+  },
+  "libraries/net/minecraftforge/coremods/4.0.6/coremods-4.0.6.jar": {
+    "Hash": "45e109ccbfab004f70e0bee211b056ce4cf12f27a08853730f654ad1d286b872",
+    "Size": 25453
+  },
+  "libraries/net/minecraftforge/coremods/5.0.1/coremods-5.0.1.jar": {
+    "Hash": "a0678f4d444c9d9ac816f91638308604576aa1297168e33a154538d1acc0c1ac",
+    "Size": 24199
+  },
+  "libraries/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar": {
+    "Hash": "db32dc040af2eea1216a145a3f5fc6bc45d006740fe696da5a9a445006167c9f",
+    "Size": 31872
+  },
+  "libraries/net/minecraftforge/coremods/5.2.6/coremods-5.2.6.jar": {
+    "Hash": "2fd763b690e701eda11b7099ddbc17b2a4e2dd0969902793da78638ca8c8a8c8",
+    "Size": 31941
+  },
+  "libraries/net/minecraftforge/coremods-api/5.3.0/coremods-api-5.3.0.jar": {
+    "Hash": "442cb0b0d5350dbf46878c8e08c2325d7c86092ff169cd1fb5847bd863a386a7",
+    "Size": 15303
+  },
+  "libraries/net/minecraftforge/eventbus/4.0.0/eventbus-4.0.0.jar": {
+    "Hash": "8754a57ff4d15dffcab15f50b691f4a9c1108b057fbcfff5c915ce928c41f84e",
+    "Size": 42873
+  },
+  "libraries/net/minecraftforge/eventbus/5.0.3/eventbus-5.0.3.jar": {
+    "Hash": "81f34dea30f014aa45ec172370ae712476a6aa7b887428d9a85f9e2bd8eda2f9",
+    "Size": 42838
+  },
+  "libraries/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar": {
+    "Hash": "c9c9aab0979e08a0489fc497ba433276648d5192608e53535bad881dfe14d712",
+    "Size": 64014
+  },
+  "libraries/net/minecraftforge/eventbus/7.0-beta.12/eventbus-7.0-beta.12.jar": {
+    "Hash": "5d4d6f2a23c4f3b7a1966cef7f774e5ce45736d9684055fcdd436227427a08e0",
+    "Size": 55157
+  },
+  "libraries/net/minecraftforge/eventbus/7.0.1/eventbus-7.0.1.jar": {
+    "Hash": "b75bf301a35aa566f7d27a75eb9c18a959fde409f533794916964d2d6b5ceb23",
+    "Size": 55412
+  },
+  "libraries/net/minecraftforge/fmlcore/1.18-38.0.17/fmlcore-1.18-38.0.17.jar": {
+    "Hash": "19060fce3c185d3cc44adf89359e7c1e85610091907761d5c7185d2933d97154",
+    "Size": 109582
+  },
+  "libraries/net/minecraftforge/fmlcore/1.18.2-40.2.4/fmlcore-1.18.2-40.2.4.jar": {
+    "Hash": "1b10cbc1ee9adb1f4a8d228242fe4915ea70c2d685ef924505f6af2135d65933",
+    "Size": 109983
+  },
+  "libraries/net/minecraftforge/fmlcore/1.20.1-47.4.20/fmlcore-1.20.1-47.4.20.jar": {
+    "Hash": "d6e80ff86208e3d1a5d80425d1a45ee89c092322288bbf14c47cfb0b6d6c722c",
+    "Size": 118909
+  },
+  "libraries/net/minecraftforge/fmlcore/1.20.1-47.4.22/fmlcore-1.20.1-47.4.22.jar": {
+    "Hash": "c389f4ec5509f7c8842f5cf717239d762789398d5488fd665bd32ab02a80187b",
+    "Size": 118908
+  },
+  "libraries/net/minecraftforge/fmlcore/1.21.1-52.1.14/fmlcore-1.21.1-52.1.14.jar": {
+    "Hash": "1b23986d3092c967289b69ed384ba168405ed17056a51f9e3203652295cd9ea2",
+    "Size": 122624
+  },
+  "libraries/net/minecraftforge/fmlcore/1.21.10-60.1.3/fmlcore-1.21.10-60.1.3.jar": {
+    "Hash": "495b2a929d6a97e27352be3a912758126bee1e0cabc1d7962c650b73041ef37f",
+    "Size": 128144
+  },
+  "libraries/net/minecraftforge/fmlcore/1.21.10-60.1.9/fmlcore-1.21.10-60.1.9.jar": {
+    "Hash": "3696766fc105c438f81d6188840f700aae98155e92a35a5cb65bdb54d4ac78c3",
+    "Size": 128144
+  },
+  "libraries/net/minecraftforge/fmlcore/1.21.11-61.1.5/fmlcore-1.21.11-61.1.5.jar": {
+    "Hash": "e9bbf08fe3ff34fa6542ab9ad4b6b6a8b93c289bf561231a5972872dbf0c3a0f",
+    "Size": 128228
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.20/fmlearlydisplay-1.20.1-47.4.20.jar": {
+    "Hash": "ae4f2216c029995d68a61cfb730b979eae3184e5c72ef16c375317dd8a21d7c4",
+    "Size": 170513
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.22/fmlearlydisplay-1.20.1-47.4.22.jar": {
+    "Hash": "dfaa10acd524c26f396dcf65c9c442848fe177d4412f0b6217a52f8dfe282c79",
+    "Size": 170512
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.21.1-52.1.14/fmlearlydisplay-1.21.1-52.1.14.jar": {
+    "Hash": "cea9866ce8fbcf2463d21f9099419b0986304b8ead7f1089632072725bd06227",
+    "Size": 170276
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.21.10-60.1.3/fmlearlydisplay-1.21.10-60.1.3.jar": {
+    "Hash": "ad88cdeb4d71be402ce7ba354b7475983a74a078c16acba93020f859c6b05861",
+    "Size": 169741
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.21.10-60.1.9/fmlearlydisplay-1.21.10-60.1.9.jar": {
+    "Hash": "4e83fcc3df7f907912bd288c27eda2894174d4cecb01dd5dde292e9bfc54315a",
+    "Size": 169741
+  },
+  "libraries/net/minecraftforge/fmlearlydisplay/1.21.11-61.1.5/fmlearlydisplay-1.21.11-61.1.5.jar": {
+    "Hash": "996ca1228d60744d4dfa6d0e15e77cf654942edef58db6669dd2a8bd397a2046",
+    "Size": 169741
+  },
+  "libraries/net/minecraftforge/fmlloader/1.18-38.0.17/fmlloader-1.18-38.0.17.jar": {
+    "Hash": "16828c49e4e1d59f2a7d7c11577f10123bf096b8f36647568b42ed495c6424ae",
+    "Size": 232264
+  },
+  "libraries/net/minecraftforge/fmlloader/1.18.2-40.2.4/fmlloader-1.18.2-40.2.4.jar": {
+    "Hash": "f179ba26594e1854cb7fa05e43dcc73145b77a29abb9ffb9e01881dd2fe8ed91",
+    "Size": 257529
+  },
+  "libraries/net/minecraftforge/fmlloader/1.20.1-47.4.20/fmlloader-1.20.1-47.4.20.jar": {
+    "Hash": "957191be01acc0ebdfb9bd7c69d2e33ce73677028425adbc6057040eab4866c6",
+    "Size": 270672
+  },
+  "libraries/net/minecraftforge/fmlloader/1.20.1-47.4.22/fmlloader-1.20.1-47.4.22.jar": {
+    "Hash": "136013541a11e43e405b49ec0a87a91a47222a51b4eb98245640b4512e973a0f",
+    "Size": 270955
+  },
+  "libraries/net/minecraftforge/fmlloader/1.21.1-52.1.14/fmlloader-1.21.1-52.1.14.jar": {
+    "Hash": "fa7cbbb48b829030f2bb5cb817dc6f5d119ccb52a23f33cd331e2faa265e80f6",
+    "Size": 248608
+  },
+  "libraries/net/minecraftforge/fmlloader/1.21.10-60.1.3/fmlloader-1.21.10-60.1.3.jar": {
+    "Hash": "8a9a4dc0f0ca5948a8903232905340bfda6d0661e4097e344c8a359fb701e050",
+    "Size": 264581
+  },
+  "libraries/net/minecraftforge/fmlloader/1.21.10-60.1.9/fmlloader-1.21.10-60.1.9.jar": {
+    "Hash": "b43c9762e1fd3c5fddd19fd5f003e32a6a18845b29acf608d28e5925044c0b1a",
+    "Size": 264581
+  },
+  "libraries/net/minecraftforge/fmlloader/1.21.11-61.1.5/fmlloader-1.21.11-61.1.5.jar": {
+    "Hash": "e8e7074d961eb0f542588745cfe33703b4958cdede8c2a7c0290188d1cb5768a",
+    "Size": 264279
+  },
+  "libraries/net/minecraftforge/forge/1.16.5-36.2.42/forge-1.16.5-36.2.42-client.jar": {
+    "Hash": "940aa8afa76aa56fd3c870d24bc392877f4355422faa82a3664ca2558959c39e",
+    "Size": 4214276
+  },
+  "libraries/net/minecraftforge/forge/1.16.5-36.2.42/forge-1.16.5-36.2.42-universal.jar": {
+    "Hash": "e30870c45e9b14e46cd38b4e1c2c0898d1079a4cb4a08046881fd946458c49b9",
+    "Size": 2540080
+  },
+  "libraries/net/minecraftforge/forge/1.16.5-36.2.42/forge-1.16.5-36.2.42.jar": {
+    "Hash": "dfeab9c7d582fce5b1112e9d3038fa0e7075296e467031ce1e2c0ba9fdcf441f",
+    "Size": 212563
+  },
+  "libraries/net/minecraftforge/forge/1.18-38.0.17/forge-1.18-38.0.17-client.jar": {
+    "Hash": "560b61f71fdba4705d8ade85600cc89ced886a6af9449640433af7cf08a4edd5",
+    "Size": 5022345
+  },
+  "libraries/net/minecraftforge/forge/1.18-38.0.17/forge-1.18-38.0.17-universal.jar": {
+    "Hash": "bd4816a576e33fe79b47330e7fda10acb4543ce530d79d21508afeabf7119f4a",
+    "Size": 2234948
+  },
+  "libraries/net/minecraftforge/forge/1.18.2-40.2.4/forge-1.18.2-40.2.4-client.jar": {
+    "Hash": "60b17807106749b2cd15b2f4676b0ed0e9855bae74023172fa7abf8c271c410f",
+    "Size": 4359753
+  },
+  "libraries/net/minecraftforge/forge/1.18.2-40.2.4/forge-1.18.2-40.2.4-universal.jar": {
+    "Hash": "7bf9632dcdb6fee3782b2948fc44b00c5c2b9cc64a81d890819ec279be84d7b5",
+    "Size": 2509316
+  },
+  "libraries/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-client.jar": {
+    "Hash": "ad9f1da4f4ae6121c3fd4ec6a67b0e89bb7466d7039879b75d7cb9592c0e5605",
+    "Size": 4848917
+  },
+  "libraries/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-universal.jar": {
+    "Hash": "3b203ea6105326b8a6d7bea8327c2793dbffbaa8e574c9c6626fe6d787591874",
+    "Size": 2507935
+  },
+  "libraries/net/minecraftforge/forge/1.20.1-47.4.22/forge-1.20.1-47.4.22-client.jar": {
+    "Hash": "ad9f1da4f4ae6121c3fd4ec6a67b0e89bb7466d7039879b75d7cb9592c0e5605",
+    "Size": 4848917
+  },
+  "libraries/net/minecraftforge/forge/1.20.1-47.4.22/forge-1.20.1-47.4.22-universal.jar": {
+    "Hash": "620a5dbbadf4f9bab61f541655ba87f6d66733c7534cd7cd302130dcf2d4239a",
+    "Size": 2508714
+  },
+  "libraries/net/minecraftforge/forge/1.21.1-52.1.14/forge-1.21.1-52.1.14-client.jar": {
+    "Hash": "879c5afd0edb02b75cbd6bd4b7e436c77fb84f24e081e27402f357aeb4f8e271",
+    "Size": 28055793
+  },
+  "libraries/net/minecraftforge/forge/1.21.1-52.1.14/forge-1.21.1-52.1.14-shim.jar": {
+    "Hash": "006fab28f50114d61c4f45092c562a670e672ab10359acd5b86441c6ad082204",
+    "Size": 15591
+  },
+  "libraries/net/minecraftforge/forge/1.21.1-52.1.14/forge-1.21.1-52.1.14-universal.jar": {
+    "Hash": "965e651c90a24d9d7d39bda2b0d2ff986d605cd55783c0dc0b873056aca121df",
+    "Size": 2960376
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.3/forge-1.21.10-60.1.3-client.jar": {
+    "Hash": "6b8a5304a954bf862b46ec21a8bd0767722d9c7091ed41d136719a3b249bd980",
+    "Size": 31989134
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.3/forge-1.21.10-60.1.3-shim.jar": {
+    "Hash": "daadb43df1522817ed554f4654e4087aa3e96a4a9e04dda71ae727ad7b455852",
+    "Size": 16665
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.3/forge-1.21.10-60.1.3-universal.jar": {
+    "Hash": "4b985e0922dd355ded3dbc905168fb0cf8eeed05869040503fee969018ca51c8",
+    "Size": 3039252
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.9/forge-1.21.10-60.1.9-client.jar": {
+    "Hash": "c28e58a227bc66fd5581145fbdb233bfec3a2ae1c67f9c49e95f6ad73de90c05",
+    "Size": 31989738
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.9/forge-1.21.10-60.1.9-shim.jar": {
+    "Hash": "1667b0ca838886a4ea00718dbf92a2cf97a41dea590b8d53abb0f098ad759423",
+    "Size": 16694
+  },
+  "libraries/net/minecraftforge/forge/1.21.10-60.1.9/forge-1.21.10-60.1.9-universal.jar": {
+    "Hash": "6d4d6cc0148e4c3dbd429d2c09cf13db38c687b7714be669175cedd214c2aa6a",
+    "Size": 3038341
+  },
+  "libraries/net/minecraftforge/forge/1.21.11-61.1.5/forge-1.21.11-61.1.5-client.jar": {
+    "Hash": "c249be246be12be367e98aef0cb6c870fafd192ac79a42d011763aba4accc20d",
+    "Size": 32623858
+  },
+  "libraries/net/minecraftforge/forge/1.21.11-61.1.5/forge-1.21.11-61.1.5-shim.jar": {
+    "Hash": "9bfdbe2f34ddb61f03778bbaa7145c339806ea3bd0b6c8766a041e0768262c39",
+    "Size": 16289
+  },
+  "libraries/net/minecraftforge/forge/1.21.11-61.1.5/forge-1.21.11-61.1.5-universal.jar": {
+    "Hash": "9ddddf92e1f8f03a84df4f342418c4ae6c40776b4239ffaceb038a669b6ead88",
+    "Size": 2921647
+  },
+  "libraries/net/minecraftforge/forge-transformers/1.21.10-60.1.3/forge-transformers-1.21.10-60.1.3.jar": {
+    "Hash": "fe89f1783f50b7bbf70efcf7dfffa9ab419f0148ac2280fddcf9a16bd30b9bc7",
+    "Size": 13296
+  },
+  "libraries/net/minecraftforge/forge-transformers/1.21.10-60.1.9/forge-transformers-1.21.10-60.1.9.jar": {
+    "Hash": "088b62ab1c9b539516e417e01934463dc4618207c74f34de20361cfe4cec3feb",
+    "Size": 13296
+  },
+  "libraries/net/minecraftforge/forge-transformers/1.21.11-61.1.5/forge-transformers-1.21.11-61.1.5.jar": {
+    "Hash": "7c5dfd788e8630bea55d89592dc2a37f11e2266ce05a8378e8745a800b9cc6fc",
+    "Size": 14752
+  },
+  "libraries/net/minecraftforge/ForgeAutoRenamingTool/0.1.22/ForgeAutoRenamingTool-0.1.22-all.jar": {
+    "Hash": "c459a06a0ff995c31335100c84fb018f12b392bb0574b5cf9e448b10f7cb3679",
+    "Size": 509933
+  },
+  "libraries/net/minecraftforge/forgespi/3.2.0/forgespi-3.2.0.jar": {
+    "Hash": "a2ea0e7a525de8f060da1f89e34406cc1f401e0c95cc58a9992dab8866534e21",
+    "Size": 20172
+  },
+  "libraries/net/minecraftforge/forgespi/4.0.10/forgespi-4.0.10.jar": {
+    "Hash": "5ec3c46f6b3ef3671ab4984d45807ae7b907e285fd6cf93b74e3626eb369397f",
+    "Size": 21869
+  },
+  "libraries/net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.jar": {
+    "Hash": "afbea13adeb1def87a358ad529acb157506b34c3ec62d02033d584ea6a28bf14",
+    "Size": 22072
+  },
+  "libraries/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar": {
+    "Hash": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+    "Size": 29831
+  },
+  "libraries/net/minecraftforge/forgespi/7.1.5/forgespi-7.1.5.jar": {
+    "Hash": "6dc1df5e18479dce2d7d65a8b706e22f70448ee79fa9123825b459b458dabcb7",
+    "Size": 31098
+  },
+  "libraries/net/minecraftforge/forgespi/8.0.0/forgespi-8.0.0.jar": {
+    "Hash": "bd275f984edefa63769a752046587184ad8858767eb96e46ff58b3e03753c5e8",
+    "Size": 30082
+  },
+  "libraries/net/minecraftforge/installertools/1.4.1/installertools-1.4.1.jar": {
+    "Hash": "c475b48e225524f3358f569ca196fc1fe459575dba45a9317618661e30c4ed1c",
+    "Size": 87401
+  },
+  "libraries/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar": {
+    "Hash": "beaa1875dd433f2dd152395c3e3c52ef2bb99f20b74860a07d70f7c4626e56d4",
+    "Size": 32195
+  },
+  "libraries/net/minecraftforge/JarJarFileSystems/0.3.26/JarJarFileSystems-0.3.26.jar": {
+    "Hash": "906f3b4f5402dfae04a78369f2964cb3985b3e80701e66430622af81f97896da",
+    "Size": 33588
+  },
+  "libraries/net/minecraftforge/JarJarFileSystems/0.4.2/JarJarFileSystems-0.4.2.jar": {
+    "Hash": "d5d1b5464fc5e44e874ebefea2eb92cb1ae01c0b8eddb8235e5b6206b69edc70",
+    "Size": 33497
+  },
+  "libraries/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar": {
+    "Hash": "6141c710b5b7b673bd544740a31339f0754d7a794cc46b952b7ef7897b7ce265",
+    "Size": 15895
+  },
+  "libraries/net/minecraftforge/JarJarMetadata/0.3.26/JarJarMetadata-0.3.26.jar": {
+    "Hash": "ad79528d4a25cfd4a3db8046917e02a305d2d9a0ebaf59d8caa8e9729c097849",
+    "Size": 15863
+  },
+  "libraries/net/minecraftforge/JarJarMetadata/0.4.2/JarJarMetadata-0.4.2.jar": {
+    "Hash": "d6ffad4eac80785bd7aff9d21ce26ebbeef419e8f7a30182f072f9f5270f87f3",
+    "Size": 15990
+  },
+  "libraries/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar": {
+    "Hash": "f7acfbafc9a715ee7d7ce2d539815b3ebccebc5064e0a7252c4a6a1c71d1e740",
+    "Size": 17374
+  },
+  "libraries/net/minecraftforge/JarJarSelector/0.3.26/JarJarSelector-0.3.26.jar": {
+    "Hash": "4d06aafefb10e91759932b896f8be364acac06ce5a84925dbeb73f208a5affcb",
+    "Size": 17346
+  },
+  "libraries/net/minecraftforge/JarJarSelector/0.4.2/JarJarSelector-0.4.2.jar": {
+    "Hash": "1c667d815b35b39fb5878ad89d58b3ba15fc690ea7eab3a7f8e9a3b057580f35",
+    "Size": 16658
+  },
+  "libraries/net/minecraftforge/jarsplitter/1.1.4/jarsplitter-1.1.4.jar": {
+    "Hash": "7b7b2882921900b74cad59008761cb18f7da1a5bca17cd7648251e0a65070067",
+    "Size": 7405
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.18-38.0.17/javafmllanguage-1.18-38.0.17.jar": {
+    "Hash": "74565e740f4deabc57c09afccfa483f1d4985a3402294bf6f1aea1ce2bf9f660",
+    "Size": 16288
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.18.2-40.2.4/javafmllanguage-1.18.2-40.2.4.jar": {
+    "Hash": "904304f6a11e660b7d29c67e05f93664ab9fab582f8853fdc802c086d24b418c",
+    "Size": 16292
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.20/javafmllanguage-1.20.1-47.4.20.jar": {
+    "Hash": "fb659dd963f14b2c34c2b935dcf1f7f40e8018c6900deaa9c673229893bb0218",
+    "Size": 16851
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.22/javafmllanguage-1.20.1-47.4.22.jar": {
+    "Hash": "8bf160a4edd05968040fec11bb55c312efa75fa11b177e6729b23c66ec8204a7",
+    "Size": 16849
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.21.1-52.1.14/javafmllanguage-1.21.1-52.1.14.jar": {
+    "Hash": "69868b7af1a87019da594d2d8a4544b3d640842f48048d5b0d8e3a3ca1754c34",
+    "Size": 19238
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.21.10-60.1.3/javafmllanguage-1.21.10-60.1.3.jar": {
+    "Hash": "2c4eb05271b71e0d16963d4c0d9caa02208608e60a5ef2d0af50244ffacf3ddf",
+    "Size": 27045
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.21.10-60.1.9/javafmllanguage-1.21.10-60.1.9.jar": {
+    "Hash": "101ab2ce11d4361ce19454b7b6c268f06bef59179f29aa55d858bc863b6cfa97",
+    "Size": 27044
+  },
+  "libraries/net/minecraftforge/javafmllanguage/1.21.11-61.1.5/javafmllanguage-1.21.11-61.1.5.jar": {
+    "Hash": "59cd30970f5de9a924149e9b2eba4cba0dfdd8e3d5ae49b770148777ccc36c64",
+    "Size": 27045
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.18.2-40.2.4/lowcodelanguage-1.18.2-40.2.4.jar": {
+    "Hash": "fb760f3008775452d13b043db7da8fb5399c03314f6a2bd3c596b289a2173132",
+    "Size": 7382
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.20/lowcodelanguage-1.20.1-47.4.20.jar": {
+    "Hash": "dcad2f72689f584892872bbb67db4ad3feabc2c5695560a44a6f03388cb13ff7",
+    "Size": 7394
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.22/lowcodelanguage-1.20.1-47.4.22.jar": {
+    "Hash": "ec9e1c6606a6a4d0f66ce8ef3b37ac28c224321954c4c7b106d6ddabd7ba0212",
+    "Size": 7393
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.21.1-52.1.14/lowcodelanguage-1.21.1-52.1.14.jar": {
+    "Hash": "d51408f9094abc45fefd74a93bbf5976fa754bbf71e876781652c9e6d644fa42",
+    "Size": 7182
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.21.10-60.1.3/lowcodelanguage-1.21.10-60.1.3.jar": {
+    "Hash": "467fdc5b797448c7d2674cc6cb6ef17a44127d8ec9c188618830f2a9d94cbe40",
+    "Size": 7179
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.21.10-60.1.9/lowcodelanguage-1.21.10-60.1.9.jar": {
+    "Hash": "54e50938904f1cbb0c3ce95eb05bdd0fbfbfddfe0660b173adbb6891cfd2de34",
+    "Size": 7179
+  },
+  "libraries/net/minecraftforge/lowcodelanguage/1.21.11-61.1.5/lowcodelanguage-1.21.11-61.1.5.jar": {
+    "Hash": "efe73116cb6e84ee72c74acb29974445303ab596120d43ab30d44985b29dd7df",
+    "Size": 7179
+  },
+  "libraries/net/minecraftforge/mclanguage/1.18-38.0.17/mclanguage-1.18-38.0.17.jar": {
+    "Hash": "8e2e04984712fdb6a9bfef59dde5f6c399c89486af72b497a81c74f84f7e4568",
+    "Size": 4980
+  },
+  "libraries/net/minecraftforge/mclanguage/1.18.2-40.2.4/mclanguage-1.18.2-40.2.4.jar": {
+    "Hash": "25dcd36d51ab1a43c020ac4f37d1dcf025563c44304cdbb4b60b2e030b610224",
+    "Size": 4986
+  },
+  "libraries/net/minecraftforge/mclanguage/1.20.1-47.4.20/mclanguage-1.20.1-47.4.20.jar": {
+    "Hash": "d9cc4e0122d008d8d619135c9e3f014112eac998cab3a2a6435770d014bb50e6",
+    "Size": 4994
+  },
+  "libraries/net/minecraftforge/mclanguage/1.20.1-47.4.22/mclanguage-1.20.1-47.4.22.jar": {
+    "Hash": "4e77837f682e912bb6bc4941c83fb227c531deeee302515fa6e624035f826368",
+    "Size": 4993
+  },
+  "libraries/net/minecraftforge/mclanguage/1.21.1-52.1.14/mclanguage-1.21.1-52.1.14.jar": {
+    "Hash": "e4a1228b5c81c14e47e573cb9b2f023bf0a682f8b5501f9d2c53de6167d2bd99",
+    "Size": 4921
+  },
+  "libraries/net/minecraftforge/mclanguage/1.21.10-60.1.3/mclanguage-1.21.10-60.1.3.jar": {
+    "Hash": "5f9602279903b545bb2a7431cf8066e9a56e89e91930722aa4d5cea4bbf36025",
+    "Size": 4820
+  },
+  "libraries/net/minecraftforge/mclanguage/1.21.10-60.1.9/mclanguage-1.21.10-60.1.9.jar": {
+    "Hash": "24e1088bc619ca96d0fe0edac51b3b8a87397894b463da0bf268d96d79585ea1",
+    "Size": 4820
+  },
+  "libraries/net/minecraftforge/mclanguage/1.21.11-61.1.5/mclanguage-1.21.11-61.1.5.jar": {
+    "Hash": "666108b71e4f967a01c9d84eb7f38c1b8660867919ab76ad5ee8c48c961e4906",
+    "Size": 4820
+  },
+  "libraries/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar": {
+    "Hash": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a",
+    "Size": 2572
+  },
+  "libraries/net/minecraftforge/mergetool-api/1.0/mergetool-api-1.0.jar": {
+    "Hash": "100f0c4d658b9dd73600ce4bb9c75657e0651f0f0f5e0b2f977f85d8f495350b",
+    "Size": 2624
+  },
+  "libraries/net/minecraftforge/modlauncher/10.2.4/modlauncher-10.2.4.jar": {
+    "Hash": "fd5b1bec9c1700052959dd2a3a934496c68cd7c0ecb18aed4d1fba784122a134",
+    "Size": 129138
+  },
+  "libraries/net/minecraftforge/nashorn-core-compat/15.1.1.1/nashorn-core-compat-15.1.1.1.jar": {
+    "Hash": "244453e27ea4709223c1418723c6be1c1e47437fa06ececf2981c939f6c3cd50",
+    "Size": 2194057
+  },
+  "libraries/net/minecraftforge/roimfs/1.0.0/roimfs-1.0.0.jar": {
+    "Hash": "ed862aa6927a05e2e2a2f7486858624c390527fb77a8a6d44d9b31ee8691f423",
+    "Size": 30240
+  },
+  "libraries/net/minecraftforge/securemodules/2.2.23/securemodules-2.2.23.jar": {
+    "Hash": "f93b81b9ed934777ba2845b62d392722fbdd9eb1c376fa869cabef57e2635677",
+    "Size": 100562
+  },
+  "libraries/net/minecraftforge/securemodules/2.2.24/securemodules-2.2.24.jar": {
+    "Hash": "40cb1fa55f48e3812eb3f823019cf906d9995bc4c9015f3f8f28471315c2a656",
+    "Size": 101247
+  },
+  "libraries/net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar": {
+    "Hash": "f6bdebb7fae108329acddfc812f237c7f6328a98e3f282a105edfc161d0215e3",
+    "Size": 69393
+  },
+  "libraries/net/minecraftforge/srgutils/0.4.3/srgutils-0.4.3.jar": {
+    "Hash": "94027d592a75d9437845c5c5a9b21708697e48ec2143b991bd264b4c7d2c0c51",
+    "Size": 69020
+  },
+  "libraries/net/minecraftforge/srgutils/0.4.9/srgutils-0.4.9.jar": {
+    "Hash": "362daead41b74baa84b51a98e6be9896c77ce15b37413ca1b367b01052f39ade",
+    "Size": 69076
+  },
+  "libraries/net/minecraftforge/srgutils/0.5.6/srgutils-0.5.6.jar": {
+    "Hash": "1aaf0178677961242c52e101c1ba8e1ee96dad054295e20eb15b98f4e6fe2e3d",
+    "Size": 72082
+  },
+  "libraries/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar": {
+    "Hash": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+    "Size": 2834
+  },
+  "libraries/net/minecraftforge/unsafe/0.9.2/unsafe-0.9.2.jar": {
+    "Hash": "f5035ab2dd1c02aa354f948a28daf2ff4215956194a98634f076ad71610fe3a4",
+    "Size": 7768
+  },
+  "libraries/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar": {
+    "Hash": "912e432c9355c4b2025d788ed87fd72bb95542e2fc967ad6875fbbeb6e1c7a1c",
+    "Size": 15977
+  },
+  "libraries/net/minecrell/terminalconsoleappender/1.3.0/terminalconsoleappender-1.3.0.jar": {
+    "Hash": "1afea1bca095068f7f4483f061feed94753be34233ddb0df9ec380fc14d5a985",
+    "Size": 16949
+  },
+  "libraries/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar": {
+    "Hash": "2796ae857d0c7be4bc3580daa4d3828d555212355f4c83d38dd0af0742b3c812",
+    "Size": 30305
+  },
+  "libraries/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar": {
+    "Hash": "86c0c189581b79b57b0719f443a724e9f628ffbb9eef645cf79194f5973a1001",
+    "Size": 122291
+  },
+  "libraries/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar": {
+    "Hash": "89fb0dc3d68f8a5961f309ee110dad7d2c1094ba204595602b71e02e104838a1",
+    "Size": 67234
+  },
+  "libraries/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3-all.jar": {
+    "Hash": "43fcb978664ba04fc0b3b1b1a14eccabb4bc87b7a415e0eb8bdd1c2f12324321",
+    "Size": 746919
+  },
+  "libraries/net/neoforged/bus/8.0.5/bus-8.0.5.jar": {
+    "Hash": "705e24f37752809499a5cd0c7dd31eaabf3d933c5d3b2060168e94e9ef62593a",
+    "Size": 30340
+  },
+  "libraries/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar": {
+    "Hash": "d24c0d3e31af23cac36a0f9f98654b875f678b27ddccd8b28d331c1878a6de4a",
+    "Size": 22659
+  },
+  "libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar": {
+    "Hash": "d9f88af1223ff23395c64ff0b0fe367563288a37bd38709bf667b6b39944bfab",
+    "Size": 31807
+  },
+  "libraries/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar": {
+    "Hash": "05d7b89f09c6de1a9b61d0e786c8fd808aed044babf321653e14abd6740d5546",
+    "Size": 15648
+  },
+  "libraries/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar": {
+    "Hash": "f34bab02a5e967650dc52b7cb37a200051a7078f7d1868597699d78697da2400",
+    "Size": 17168
+  },
+  "libraries/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar": {
+    "Hash": "0260881294d8b218afe3d673f084d3745a55c28b35205d07d5e62d7f22202a00",
+    "Size": 2550
+  },
+  "libraries/net/neoforged/neoforge/21.1.235/neoforge-21.1.235-client.jar": {
+    "Hash": "4a36fc577de9408288e3641c68298279a30da731876c4a66fe1d6041602c2c5d",
+    "Size": 5673824
+  },
+  "libraries/net/neoforged/neoforge/21.1.235/neoforge-21.1.235-universal.jar": {
+    "Hash": "dbded1a88b4a4f4e30a981672e58132dbd0cae64677e33a2ad867d00a4343d5e",
+    "Size": 3542501
+  },
+  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt": {
+    "Hash": "7bd3e2be95fa246778b90b078dbb78b5d1a7a98853baea5e1321a6c3d5383929",
+    "Size": 5636727
+  },
+  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt": {
+    "Hash": "8081431dcb7c2428db07582db7135be739fa50b123103b3eaf14b2ae16ea37a6",
+    "Size": 5601343
+  },
+  "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip": {
+    "Hash": "3fcdf0f0d115774cfceaf206a05a6dc964e2189bfd00f5b5f863e37f4b7733c7",
+    "Size": 1683830
+  },
+  "libraries/net/neoforged/srgutils/1.0.0/srgutils-1.0.0.jar": {
+    "Hash": "16663ae2504a0522cca386af6c11281d3fde61d25b6bd2690d7200e900b26c36",
+    "Size": 71421
+  },
+  "libraries/org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar": {
+    "Hash": "54665d2838cc66458343468efc539e454fc95b46a8a04b13c6ac43fc9be63505",
+    "Size": 326305
+  },
+  "libraries/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar": {
+    "Hash": "a80502c3140ae7acfbb1f57847c8eb1c101461a969215ec38c3f1ebdff61ac29",
+    "Size": 337868
+  },
+  "libraries/org/checkerframework/checker-qual/2.0.0/checker-qual-2.0.0.jar": {
+    "Hash": "fc8441632f5fa5537492c9f026d1c8b1adb6a7796f46031b04b4cc0622427995",
+    "Size": 343222
+  },
+  "libraries/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar": {
+    "Hash": "e316255bbfcd9fe50d165314b85abb2b33cb2a66a93c491db648e498a82c2de1",
+    "Size": 223979
+  },
+  "libraries/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar": {
+    "Hash": "e067f29a3701426b67ed973036949c6e58ca5bb53eef7240b2e71e286d252a9e",
+    "Size": 99701
+  },
+  "libraries/org/jline/jline/3.12.1/jline-3.12.1.jar": {
+    "Hash": "babda835ee57f2eb87ee088e53f8af7609f7117240c22792dc65539478b556e4",
+    "Size": 732926
+  },
+  "libraries/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar": {
+    "Hash": "4d1037c7110027ed64816c510fad2afa0a5aa9bbc38fb9f0e772870823fcad2a",
+    "Size": 150765
+  },
+  "libraries/org/jline/jline-reader/3.20.0/jline-reader-3.20.0.jar": {
+    "Hash": "acd1c94d1e228aa7b7962f69b21ed3a9fd828eb3a63e4baf9086954e626af1f0",
+    "Size": 171052
+  },
+  "libraries/org/jline/jline-reader/3.25.1/jline-reader-3.25.1.jar": {
+    "Hash": "26333a275de502adf1dd9e6ea50aa0b4021412c71490df9ed5e88a648886ee89",
+    "Size": 183668
+  },
+  "libraries/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar": {
+    "Hash": "eb6115680f732562f0e8e6777f127dece81e23b25015925f3c4a2a900d48cc9e",
+    "Size": 211712
+  },
+  "libraries/org/jline/jline-terminal/3.20.0/jline-terminal-3.20.0.jar": {
+    "Hash": "12125170e795519ba6dc8010c070b53c76aae92b485c1e37530e54ab5dd08d43",
+    "Size": 228481
+  },
+  "libraries/org/jline/jline-terminal/3.25.1/jline-terminal-3.25.1.jar": {
+    "Hash": "c0f5d70901255da66a94e59778b265d19f9308342578e34c88fc92d1b0c65fef",
+    "Size": 261895
+  },
+  "libraries/org/jline/jline-terminal-jna/3.25.1/jline-terminal-jna-3.25.1.jar": {
+    "Hash": "58ca9d719c373206af15775ee3cd5f268136ea0d0c4e009c3e96a6d4612d5c66",
+    "Size": 73759
+  },
+  "libraries/org/joml/joml/1.10.5/joml-1.10.5.jar": {
+    "Hash": "cac9f22f83a7aa33eebda73c16ff5261e3cb4911b6bafcf4c79ea486099d0c9a",
+    "Size": 712082
+  },
+  "libraries/org/joml/joml/1.10.8/joml-1.10.8.jar": {
+    "Hash": "bf19510145178df82cd3bd37edd514c13f411531ec5545299fd3abcbc98fe7c2",
+    "Size": 778846
+  },
+  "libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar": {
+    "Hash": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+    "Size": 3819
+  },
+  "libraries/org/lwjgl/lwjgl/3.2.2/lwjgl-3.2.2-natives-windows.jar": {
+    "Hash": "59e8c44b4a119da9321bb117a9edc68c8dbefb60c72c0739233ada0b6114d715",
+    "Size": 279593
+  },
+  "libraries/org/lwjgl/lwjgl/3.2.2/lwjgl-3.2.2.jar": {
+    "Hash": "600591641bf3e168102cc0bc8ff31e57cd6717fcf882dbf453aa98cb92fb0a9b",
+    "Size": 321900
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "ce3def195e9174f7df0039bbd555d83ae2a5e2358ee6fa02a27232f5d100f0de",
+    "Size": 130064
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-x86.jar": {
+    "Hash": "e90c1f9cf5701aeef2982ebf0905a2b991f4622b8a7f8250eaf0873b5a0a0223",
+    "Size": 134695
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows.jar": {
+    "Hash": "093d13d62a6434bc656bf10a3b37e2530fd9af3b0bc20f8e9545be58659d1443",
+    "Size": 159361
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar": {
+    "Hash": "cf83f90e32fb973ff5edfca4ef35f55ca51bb70a579b6a1f290744f552e8e484",
+    "Size": 724243
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "d35582ca7edff59d4a5c8f4a0edec779caea4ca8e26c9aff8244710049bb4350",
+    "Size": 133378
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows-x86.jar": {
+    "Hash": "22a22338262554eb5e133c8441deeedac84da082eb3bac84d032da4faf369749",
+    "Size": 139653
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows.jar": {
+    "Hash": "5ee63a19187efe5bb8747fd24f7b13257db348df5ad641113a3695e43f213959",
+    "Size": 165442
+  },
+  "libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar": {
+    "Hash": "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4",
+    "Size": 785029
+  },
+  "libraries/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "87cbeacc58dc4a77d7f6eb9929424a34cf34c3e09e4ad8344cdc4e9898366a40",
+    "Size": 147895
+  },
+  "libraries/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1-natives-windows-x86.jar": {
+    "Hash": "04238aa47ddde7789a44a1b9bfe2b88d80b900c1130a6ed9cc7b82a8ababf06d",
+    "Size": 149548
+  },
+  "libraries/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1-natives-windows.jar": {
+    "Hash": "21872776b9be0a93c746d6f28797c12ac47a75e0f0188e5a4fad0c20c9a6a07e",
+    "Size": 176521
+  },
+  "libraries/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1-unsafe.jar": {
+    "Hash": "28b8dd3421e11e90d4d93dd3b7c9261aeda2d67645324bee0194e175f6963de2",
+    "Size": 1062128
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "b589983ec143ff09acd8d9a215b4ef3f80750855646c1b96279066ea5e44f40c",
+    "Size": 886068
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows-x86.jar": {
+    "Hash": "75a798a5f492e1376d05dc637a9105198e71d06f38a11e9bce1c5072e0d60b3a",
+    "Size": 877480
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows.jar": {
+    "Hash": "022e59514b1ecb45249413ae62ad094971d7ac88c0dce9a32c627d06a3c01a1f",
+    "Size": 1035586
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar": {
+    "Hash": "e1a7ab07106349d9a8a68f6860b7b73b353c502b81e662aca77f931c6fdd3de8",
+    "Size": 450896
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "dfd620b415a537eb452e8a16825cbd41ece2b5496794114305a8ddb1efb94dbb",
+    "Size": 970159
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1-natives-windows-x86.jar": {
+    "Hash": "3079ac0b1bc60be2893dbef788a2ca25255b0e91a997658a20da297298c7e88d",
+    "Size": 934284
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1-natives-windows.jar": {
+    "Hash": "963c76cbc89f1c97c8448621f5f0e67da58a6bc43128e197b7fb616dc2395557",
+    "Size": 1086613
+  },
+  "libraries/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1.jar": {
+    "Hash": "c57a40cedf39c4f3dfe25df596c0933cecb91d323c3fc4c2ed08661d1b79d8c7",
+    "Size": 464342
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.2.2/lwjgl-glfw-3.2.2-natives-windows.jar": {
+    "Hash": "1e3d07b431f9329294eb2c79036831c3ed8ab4ebc2ff6c8c37996c4ca7fc7dcb",
+    "Size": 266648
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.2.2/lwjgl-glfw-3.2.2.jar": {
+    "Hash": "45b6ec9491f09260f0c8218762c021bffe0e1b96f650891d9c773d50fdc945c9",
+    "Size": 108907
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "1c8209a714eb3309d711786f01a068c8a2307bba947306530f47b86d47ef378d",
+    "Size": 123808
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-x86.jar": {
+    "Hash": "a58020066e1e3d53ffc4c7fb4a158c0cb3ffb4f33aaeb3e54d2552732194c412",
+    "Size": 139251
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows.jar": {
+    "Hash": "9e744ecb84029d7acedae876e2557659184a29afee55e453f4ab2567349bf849",
+    "Size": 145512
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar": {
+    "Hash": "08bbc34eb752f863e37f83ab1c7b0c22f7cb26d0f8fb0a4a4a8c6028ac45b385",
+    "Size": 128801
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "70ca9db0d2764cb9dbc8fb5fd425318c5af597173b134d03259e2030652e94b5",
+    "Size": 141970
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows-x86.jar": {
+    "Hash": "9646555d405f0d2a3a9576b506f57c1632af64f69a8ae58cb0448ae04a9c7824",
+    "Size": 157123
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows.jar": {
+    "Hash": "98155b451dfc6f585089dec77a12f9c05789c4dceb8da472f9d308160101a70d",
+    "Size": 166368
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar": {
+    "Hash": "bedc757fd2b1b255146db26b74b9cbd1fcf5644b89b47b104fa721c741604259",
+    "Size": 135546
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "a4ba37d3ed241371c8e83f71acbea81d690e0784b22086d98486ec02363250a6",
+    "Size": 153879
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1-natives-windows-x86.jar": {
+    "Hash": "ca0270e9a6fb66f7877d5edcb1a7aa939d07a5bc1d781bfa7af38ffa47fe27ef",
+    "Size": 166065
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1-natives-windows.jar": {
+    "Hash": "20adab06c8f5bf1e3515a7e64db261cd83ca8131d674dc5f0af93b514deedac8",
+    "Size": 173265
+  },
+  "libraries/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1.jar": {
+    "Hash": "c2d93964f0a8b2a846708c7fb1b0a095e7d79dce8ea4c543969ffef508027190",
+    "Size": 151893
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.2.2/lwjgl-jemalloc-3.2.2-natives-windows.jar": {
+    "Hash": "71a5cd5789fe3212a4a26f0704b38bbc189f29a8ec8b24b17d3c75cca5bd424e",
+    "Size": 220623
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.2.2/lwjgl-jemalloc-3.2.2.jar": {
+    "Hash": "d8a0eacb25b5336b5a673e1431adf123a78cce10f263bb043230e5c59d673e82",
+    "Size": 34848
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "c186df9b20a4dfa5cf853215ef519399f55ce374f682fc2c35d26249a2c7a363",
+    "Size": 114250
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-x86.jar": {
+    "Hash": "639bb2d75df3dd59ea7b0bf8b847e0af57074694d793920ba1c9537897b2c3d8",
+    "Size": 110405
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows.jar": {
+    "Hash": "225f37df5500614675be9acb6278cb6c9c80a349264798b2cfc7ec434f1ed472",
+    "Size": 135585
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.jar": {
+    "Hash": "ee49fc0a8d9456452e54cd6f777823eda666e2c63fc14d65b2fd2cc2cfed5dbe",
+    "Size": 36601
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "1f204ace18e3512765003d83b9a853856f65dda70b63b9722638483f2d5d34c2",
+    "Size": 154415
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows-x86.jar": {
+    "Hash": "d9b4e06e2a84205583fb05440d2238385a91cb01a060ddb1d376223ae225f14a",
+    "Size": 148612
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows.jar": {
+    "Hash": "9949c8e49998bd0c878d842884011f1383e2851005091e0b2bcf7b7671b848eb",
+    "Size": 180344
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar": {
+    "Hash": "e99e31269e6678a4bfc62ef24c50a481c01cbdd004861ece9a59ba12768c6516",
+    "Size": 43896
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "9da797a1957442e37b1eeba503a099a47c859cab17e0b3d222cfb03d0d3bfce9",
+    "Size": 158939
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1-natives-windows-x86.jar": {
+    "Hash": "710d97b446e88ca1ee5a1af8335f3c06b60cb49e29f2c9ce4c49bf1a49d4a4a1",
+    "Size": 151189
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1-natives-windows.jar": {
+    "Hash": "71785f161a015a1a8941a1a3ed7bb007570bb0ef7d95d8725f6acb0634ec577e",
+    "Size": 184339
+  },
+  "libraries/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1.jar": {
+    "Hash": "184866f4dcb444666e9062f690c389d69e4a62dd7fd9e2bb13ab7bdf3d03bd1e",
+    "Size": 47872
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.2.2/lwjgl-openal-3.2.2-natives-windows.jar": {
+    "Hash": "1c53175903e33165c308408d51630473f8d1f8ac50e3f1767296ecd3121dc7a6",
+    "Size": 1310102
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.2.2/lwjgl-openal-3.2.2.jar": {
+    "Hash": "164f73a2be18bb1d158a47205cc33f8156fc4325454c234d0e062b84afd67223",
+    "Size": 80012
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "a62cf181751a439e9b9c4a346920b64cf96a567a9ee21e566764bcac20f0750c",
+    "Size": 505234
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-x86.jar": {
+    "Hash": "7d5b5b6fad5efbb2e8c24f347600c7cbc6efdd1361fd37b0b5a13319231e851e",
+    "Size": 520313
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows.jar": {
+    "Hash": "5f7e666aa24ca8b3fb758e72c03ffb9d809b30489c6a7b47ead67c6977ff654e",
+    "Size": 576872
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.jar": {
+    "Hash": "7325ee1b91a8a10c0626c69b557a88f2df6ac1bdca0e52e2a92d324249f2cad0",
+    "Size": 88237
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "875f81451731df2cac48bbe3c4559834a94d36fc15f461c933e4d4acdd2f1f26",
+    "Size": 630410
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows-x86.jar": {
+    "Hash": "852ca4e36b1fdfdd3efb6ce42f08b7d0f957b04c4bcfbd78057b0c799f399231",
+    "Size": 638424
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows.jar": {
+    "Hash": "e3da7c3db25c81db8d425ef1e3dbfa15000b040d669f008b0813c94333ac96c8",
+    "Size": 698720
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar": {
+    "Hash": "ae0e82767cacf08921f578fba9d84753ddeb00ceada0510a2b4a882be28fbf95",
+    "Size": 110586
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "738145e659b5cd6353d7caa99f53af190ec430e0343db723e91204d3e3fef63e",
+    "Size": 885200
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1-natives-windows-x86.jar": {
+    "Hash": "30bbb758865b104a9079703eb87862318341e3b1f0c504e369f97e4ff7f675fd",
+    "Size": 906799
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1-natives-windows.jar": {
+    "Hash": "28d4065b9c6be68454eb4d7c0da665bd4bc7cc77d854c1f67afbd2f38ff730a3",
+    "Size": 978825
+  },
+  "libraries/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1.jar": {
+    "Hash": "824a68b6f22220feb45cdaf06ebd5496b96e38c50e2588fc3ea0e819f910cf28",
+    "Size": 153919
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.2.2/lwjgl-opengl-3.2.2-natives-windows.jar": {
+    "Hash": "f43182267b06c367fedf1ea2c1be6be0483bc43531bf3a736cdf388b87e86139",
+    "Size": 170798
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.2.2/lwjgl-opengl-3.2.2.jar": {
+    "Hash": "8ef989f6b6956dcafffc76a57389d46cbcec749c3b87a2a53a51dd28229f185b",
+    "Size": 929780
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "ce0463d1557baf3a7c19fc1a7b4b633c5d4d6df30252a35aaa50294dde063562",
+    "Size": 82445
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-x86.jar": {
+    "Hash": "683d8ad3d0d0977a6ea18b88a4cbe7e8fd4f06c1ab21babedab88309740bcc60",
+    "Size": 87463
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows.jar": {
+    "Hash": "851b9b593cac21e3af51dd4c303e8df3fe6a344a3f81d6b9bcc186e7e540bfda",
+    "Size": 100205
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar": {
+    "Hash": "e436d2144f3a36fff772fd64233316809b795f390defd4d55660fc686e7c2834",
+    "Size": 921563
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "68c8dbc41436e421ff0b3927e62d2aa533552d8f02d73de3fd928d7a51fd797a",
+    "Size": 83095
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows-x86.jar": {
+    "Hash": "9d99d203de4e31286cae753a1dfb981367c93734f1944644ba71be521b3af2cc",
+    "Size": 88612
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows.jar": {
+    "Hash": "f45e5f60596b03b2e3d8b98a123c855ebd0b5154c8155dc2a56b890ccc907477",
+    "Size": 101535
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar": {
+    "Hash": "5062da750e5f7ec89e27e8b67b7d40fa8c4b16890159e35f828116ce6c8eca1e",
+    "Size": 929192
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "976d4a24cceebfcf84ec3ba06ba2ab23aa077e4cd25f0aedb74d3b1828534b41",
+    "Size": 84348
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1-natives-windows-x86.jar": {
+    "Hash": "7f5b16207a9fc292ccf113f94b2b49bd5a4582b1b8a001498e6a2b4a2eddb0cb",
+    "Size": 89816
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1-natives-windows.jar": {
+    "Hash": "e174a206709a91c89a840b5d935831bdb386f435ed224e570a0f15b063b4d9b4",
+    "Size": 97635
+  },
+  "libraries/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1.jar": {
+    "Hash": "a76b8fd9ff7428ae5e0f01b8f91a4e44debba87285048e965757742093418702",
+    "Size": 937660
+  },
+  "libraries/org/lwjgl/lwjgl-shaderc/3.4.1/lwjgl-shaderc-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "1ced6adc0187334b0eaace8e7afde299c8fef2ee7721e4427a92f6a06676f002",
+    "Size": 2277252
+  },
+  "libraries/org/lwjgl/lwjgl-shaderc/3.4.1/lwjgl-shaderc-3.4.1-natives-windows-x86.jar": {
+    "Hash": "093a6c27a669a3e48cf7ba9a707103f3409c2a16b67b0d716373f7c1a38ec723",
+    "Size": 2184640
+  },
+  "libraries/org/lwjgl/lwjgl-shaderc/3.4.1/lwjgl-shaderc-3.4.1-natives-windows.jar": {
+    "Hash": "d1449f6e4969797230545ec77c2f7478862379e586b35530c3d3651c926cc9ca",
+    "Size": 2448578
+  },
+  "libraries/org/lwjgl/lwjgl-shaderc/3.4.1/lwjgl-shaderc-3.4.1.jar": {
+    "Hash": "72293c0d58aa07205f67233efed3769111e8312c73bd8e1f4c13a44ab255f27f",
+    "Size": 153051
+  },
+  "libraries/org/lwjgl/lwjgl-spvc/3.4.1/lwjgl-spvc-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "c33f9780b1cf1b2c0df34df7d1c311d8b495ed364dcc5dc6a9bbbc5f124ed703",
+    "Size": 932076
+  },
+  "libraries/org/lwjgl/lwjgl-spvc/3.4.1/lwjgl-spvc-3.4.1-natives-windows-x86.jar": {
+    "Hash": "bd19824bd17cb0f9fabb1291e2dc4cfaa597cf60b5767adee1f29933cf62b6f7",
+    "Size": 841941
+  },
+  "libraries/org/lwjgl/lwjgl-spvc/3.4.1/lwjgl-spvc-3.4.1-natives-windows.jar": {
+    "Hash": "4ed243f8895a5bf026461b2534b48290d2c06ffd1ad6398cb59368eb76ea1146",
+    "Size": 945196
+  },
+  "libraries/org/lwjgl/lwjgl-spvc/3.4.1/lwjgl-spvc-3.4.1.jar": {
+    "Hash": "3c453700ea383d6f9ad736ed1d268d45b716d5acf27e9cc4f8c15c8fca1c421c",
+    "Size": 148285
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.2.2/lwjgl-stb-3.2.2-natives-windows.jar": {
+    "Hash": "79e773c48c6a7d4c24a3ebb3d36541c9668d790752623c5bb1eba361988c44b2",
+    "Size": 465810
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.2.2/lwjgl-stb-3.2.2.jar": {
+    "Hash": "79800c9c80dcadbbbd2b3b40ae17258f7d3e81bad5bf0832217a87fc0d2587c2",
+    "Size": 104469
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "a7f7d7cda44d627659e80c3cf4868b531d9d6ab81e9dfdd5edca6381a0d1f618",
+    "Size": 216848
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-x86.jar": {
+    "Hash": "bf73e3b51bb430e588bd158e96cca298e98ca12f29dc5cf1445c1f0c5c39ba1b",
+    "Size": 225147
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows.jar": {
+    "Hash": "fd6ff7a26e8645af79a0d21ca73e8dc9e473f3402d1333e544a81d21ca5077e7",
+    "Size": 256301
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.jar": {
+    "Hash": "64e5ccce2fc7cbcf0c834a5be8642d9e2498ce3fe31c14ff1df741878a3f8121",
+    "Size": 112380
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "3d1454dfbad9e1b8a7da25e2928c16a4a63a14050b27da1912c3be0c60b02e7c",
+    "Size": 219511
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows-x86.jar": {
+    "Hash": "46424e45459733b26c4a7b0dd2695209cb6938dafa3a9012c6a5682c94a2c40e",
+    "Size": 227800
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows.jar": {
+    "Hash": "d12ab866fe1169e924ac5b4d6bb7767ae7842a9fc8652798682c0069bb73fcf2",
+    "Size": 261297
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar": {
+    "Hash": "0cff7aa46ea9d70fcc20857015293ea80fbf21adcac34600c84da9b81a44ca93",
+    "Size": 120283
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "7e67e1d44580a212f59b46d9160e3a6671826d4ea612eb706a32a090a926a122",
+    "Size": 241125
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1-natives-windows-x86.jar": {
+    "Hash": "f24ea6265ff1a6996ca568fdc8f7ee3f10b34b71f16b30a91a01933465ced66b",
+    "Size": 254284
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1-natives-windows.jar": {
+    "Hash": "f782d33034d90967e92d45633f4a5c11658802f083507d2323f78aede8752b04",
+    "Size": 293099
+  },
+  "libraries/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1.jar": {
+    "Hash": "3d77b0a242b8a52788934356560191db910ed242ab23c521d55f030b4e867970",
+    "Size": 142927
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.2.2/lwjgl-tinyfd-3.2.2-natives-windows.jar": {
+    "Hash": "2b30080dc2816d7d96fc293be82f38b9fdea4e7c5e7fffd355a3d9042e03b14b",
+    "Size": 208314
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.2.2/lwjgl-tinyfd-3.2.2.jar": {
+    "Hash": "2e084e0faf7390979e7a19fc9605378b24dabc319bdd62a49de9def331c67693",
+    "Size": 7092
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-arm64.jar": {
+    "Hash": "50e5d0345dcbe004972de853aa54650c77b3f0d0d2056dd5bae0f66528ebe78f",
+    "Size": 109139
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-x86.jar": {
+    "Hash": "fb244153f2ff990716d263a859c2e170c7e5db2ea42993831083c79527212517",
+    "Size": 110042
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows.jar": {
+    "Hash": "ecc7152109680597569d9b322045f29c1a7ddeec7182cf69189dae154138b9c8",
+    "Size": 127930
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.jar": {
+    "Hash": "488f51ed95f0fac48d1d87cb0e3bac08c012dcbf6ef3c1688685d708cdbccd56",
+    "Size": 6767
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar": {
+    "Hash": "71076fc5c01788577719f4b1983473026b2eb8cbb02d3dc736f8b5724a49fd8c",
+    "Size": 110867
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows-x86.jar": {
+    "Hash": "43c9264f0661087b06ae29d78aab98121dfad69efe3202424e3419738d5e9994",
+    "Size": 111797
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows.jar": {
+    "Hash": "02285911f1c881735fa4d0eb141ffeaafd9a2bb9349d98f7c1fb8a9cb49c0f58",
+    "Size": 130253
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar": {
+    "Hash": "ee0515054ee19a3f4088426fee9d879eb2ee657b07e5064e4e2c851f6adcf14b",
+    "Size": 13400
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "8a08098521d0e3db27eb936f9d1352b48e795caf629f458d83cc7fa9a5528749",
+    "Size": 114061
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1-natives-windows-x86.jar": {
+    "Hash": "bf801c166340aafab8ddfbf005111edff9b25dfa6fb3ef1728945e6e40a01fe1",
+    "Size": 113387
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1-natives-windows.jar": {
+    "Hash": "1d459b70aa8b23d3a4f800e6eee5441792751112980df8f6c08572e7d21f15b6",
+    "Size": 131192
+  },
+  "libraries/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1.jar": {
+    "Hash": "3ffad01103b6cbc8c12c7156691fd87a96f063600a5ff5c9087d321c6736963a",
+    "Size": 15931
+  },
+  "libraries/org/lwjgl/lwjgl-vma/3.4.1/lwjgl-vma-3.4.1-natives-windows-arm64.jar": {
+    "Hash": "7e4ea965c20c9a31bdcbd1f9d8089ddaf7e23ff9b16fb62e436e26fdea055200",
+    "Size": 111209
+  },
+  "libraries/org/lwjgl/lwjgl-vma/3.4.1/lwjgl-vma-3.4.1-natives-windows-x86.jar": {
+    "Hash": "53afdca1052ef63ba1b71dde92491a1ddf179b26be2db2a577161e75281a9c2a",
+    "Size": 112747
+  },
+  "libraries/org/lwjgl/lwjgl-vma/3.4.1/lwjgl-vma-3.4.1-natives-windows.jar": {
+    "Hash": "b79a4f0679fa5902fafb345792314e400dfdcf04b4c15df700363c448c27ba15",
+    "Size": 128495
+  },
+  "libraries/org/lwjgl/lwjgl-vma/3.4.1/lwjgl-vma-3.4.1.jar": {
+    "Hash": "d6a9677b5d487c97b874c18cb9c726197e9a8773f6a1c031ea9f5950b8c0b3c2",
+    "Size": 109209
+  },
+  "libraries/org/lwjgl/lwjgl-vulkan/3.4.1/lwjgl-vulkan-3.4.1.jar": {
+    "Hash": "7f39be7c1e7b14b47d18ec5e23dd25240d2e41c090393524615d760203bf14a6",
+    "Size": 8356700
+  },
+  "libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar": {
+    "Hash": "d74a3334fb35195009b338a951f918203d6bbca3d1d359033dc33edd1cadc9ef",
+    "Size": 682804
+  },
+  "libraries/org/slf4j/slf4j-api/1.8.0-beta4/slf4j-api-1.8.0-beta4.jar": {
+    "Hash": "602b712329c84b4a83c40464f4fdfd0fe4238c53ef397139a867064739dbf4e0",
+    "Size": 44213
+  },
+  "libraries/org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar": {
+    "Hash": "b36b99b8d99ea7857554d9b25dfdbd1fb25378c926f7b9e0249983c99335b2c4",
+    "Size": 61388
+  },
+  "libraries/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar": {
+    "Hash": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+    "Size": 69435
+  },
+  "libraries/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar": {
+    "Hash": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+    "Size": 69908
+  },
+  "libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar": {
+    "Hash": "0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c",
+    "Size": 64579
+  },
+  "libraries/org/spongepowered/mixin/0.8.4/mixin-0.8.4.jar": {
+    "Hash": "751118c1d01800c0000a253d10a66f8c1b755805b2b13bfb0c21624fac905661",
+    "Size": 1069391
+  },
+  "libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar": {
+    "Hash": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+    "Size": 1089277
+  },
+  "libraries/org/spongepowered/mixin/0.8.7/mixin-0.8.7.jar": {
+    "Hash": "87aaa7ee080465ed7ea13616679534abcdbfdd636b4752d0eff0a00017e235c0",
+    "Size": 1134454
+  },
+  "libraries/org/tlauncher/authlib/2.0.28.12/authlib-2.0.28.12.jar": {
+    "Hash": "430e27684b0cf445376c3ca647adec7362be60b992798017d4b078a1f90031f9",
+    "Size": 83808
+  },
+  "libraries/org/tlauncher/authlib/3.2.38.5/authlib-3.2.38.5.jar": {
+    "Hash": "c191d3bf5be823b67641997fe6743209705fb8bc52916a8aaa276bee3828185f",
+    "Size": 110484
+  },
+  "libraries/org/tlauncher/authlib/3.3.392/authlib-3.3.392.jar": {
+    "Hash": "b5638b66bb4984580e5c458edfd5755c205f3b143c25dec47bfb7ad107518348",
+    "Size": 106379
+  },
+  "libraries/org/tlauncher/authlib/4.0.43.1/authlib-4.0.43.1.jar": {
+    "Hash": "06c1c1330e26ebc0d196ed28a65f7d402665cc30761c444b9d296a75c26f5e09",
+    "Size": 131327
+  },
+  "libraries/org/tlauncher/authlib/6.0.54.2/authlib-6.0.54.2.jar": {
+    "Hash": "8a354b9d4fdd7f0ea95499a8319144d161b4b01fba63445fb3d166b422dce4ef",
+    "Size": 122405
+  },
+  "libraries/org/tlauncher/authlib/7.0.619/authlib-7.0.619.jar": {
+    "Hash": "8f802e4d3aa13e03d85aeea2226aa8d24bcf149b7e61bd7ecde67878b6b6f5e2",
+    "Size": 123264
+  },
+  "libraries/org/tlauncher/patchy/1.3.9/patchy-1.3.9.jar": {
+    "Hash": "f7aaf49cdd8b43c15b239f07ac052202441f4d8887e0122c28be3073473aa465",
+    "Size": 23642
+  },
+  "libraries/org/tlauncher/patchy/2.1.6/patchy-2.1.6.jar": {
+    "Hash": "ec4bdcb885224795b410364ff8f991d72265db5769a2f687ec8d6d385d5c320a",
+    "Size": 10116
+  },
+  "libraries/org/tlauncher/patchy/2.2.101/patchy-2.2.101.jar": {
+    "Hash": "051645a22a88f020a971c2b637b29c296ce1b4f23466cfb10374f40475e0af32",
+    "Size": 4438
+  },
+  "libraries/org/tlauncher/tl_skin_cape_1.21.9_1.21.10/1.38/tl_skin_cape_1.21.9_1.21.10-1.38.jar": {
+    "Hash": "d36bbe8712454fdc5bb792b8781fefcf34f941413e57a4d715dd81a507bd6c31",
+    "Size": 1548841
+  },
+  "libraries/org/tlauncher/tl_skin_cape_1.21.9_1.21.10/1.38d/tl_skin_cape_1.21.9_1.21.10-1.38d.jar": {
+    "Hash": "d36bbe8712454fdc5bb792b8781fefcf34f941413e57a4d715dd81a507bd6c31",
+    "Size": 1548841
+  },
+  "libraries/org/tlauncher/tl_skin_cape_1.21_1.21.1/1.38/tl_skin_cape_1.21_1.21.1-1.38.jar": {
+    "Hash": "890ca834e121bea0583dbb608b1bf4942b4e6a4d6c88944682d822f0c0f9a468",
+    "Size": 1219432
+  },
+  "libraries/org/tlauncher/tl_skin_cape_1.21_1.21.1/1.38d/tl_skin_cape_1.21_1.21.1-1.38d.jar": {
+    "Hash": "890ca834e121bea0583dbb608b1bf4942b4e6a4d6c88944682d822f0c0f9a468",
+    "Size": 1219432
+  },
+  "libraries/org/tlauncher/tl_skin_cape_fabric_1.21.9_1.21.10/1.38/tl_skin_cape_fabric_1.21.9_1.21.10-1.38.jar": {
+    "Hash": "6107e8fee718a62cf2315ae111d57108f13e50f90466bb3b619a48c0f44f2d6e",
+    "Size": 1580648
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.15.2_1.16.5/1.37/tl_skin_cape_forge_1.15.2_1.16.5-1.37.jar": {
+    "Hash": "5a62e4ea6c47c79fff65c9327ca0700700c08805871a406e3fc46b032c26dcdc",
+    "Size": 590859
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.18_1.18.2/1.38/tl_skin_cape_forge_1.18_1.18.2-1.38.jar": {
+    "Hash": "305d5696188ef69834d9449a8f13b137b01a2ae8fefe8e47e2a6f17d36f19d82",
+    "Size": 1180298
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.20/1.38/tl_skin_cape_forge_1.20-1.38.jar": {
+    "Hash": "a6aa1286aa847ff9b6029c8901bbad30e05b4bcbc967142125c35499dfe5f5d3",
+    "Size": 1180127
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.21.1/1.39/tl_skin_cape_forge_1.21.1-1.39.jar": {
+    "Hash": "137ff13d00a79cd83455ec88de52ab49ebf16d43e092da783a57b217fc27a4fe",
+    "Size": 1554374
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.21.11/1.38/tl_skin_cape_forge_1.21.11-1.38.jar": {
+    "Hash": "8d22c28b6819fe01c73f8f42c55e650fd5c1e17665b58112d340ea145567b59e",
+    "Size": 2792464
+  },
+  "libraries/org/tlauncher/tl_skin_cape_forge_1.21.9_1.21.10/1.38/tl_skin_cape_forge_1.21.9_1.21.10-1.38.jar": {
+    "Hash": "9d9892c4f489dc1e7a0737333bddc47982cf4257222beabaeec59bbdd37dc755",
+    "Size": 1509869
+  },
+  "libraries/org/tlauncher/tl_skin_cape_opti_1.21.11/1.38/tl_skin_cape_opti_1.21.11-1.38.jar": {
+    "Hash": "60a168004585d131af18bcc002c865336adcbe0bd460a644cb58bb96104214f3",
+    "Size": 2831778
+  },
+  "libraries/at/yawk/lz4/lz4-java/1.10.1/lz4-java-1.10.1.jar": {
+    "Hash": "a58a84c4271e50df4c96ed916ccb7e48a869f8ed9cdcda1ad5d3d4c33b0214a3",
+    "Size": 910232
+  },
+  "libraries/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar": {
+    "Hash": "1de8ff91b90fba9d4896b8617ed3594c2e4390d321d5a92c34f80e62e406c1b0",
+    "Size": 683071
+  },
+  "libraries/com/electronwill/night-config/core/3.6.3/core-3.6.3.jar": {
+    "Hash": "14e9554e9c48abfe7449e4451e597bfc0d85074fc6c80a377488c067c313fd7c",
+    "Size": 199091
+  },
+  "libraries/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar": {
+    "Hash": "1bc71c67b54ba9c8e5030b3ddaef7dee16ae43fee6850368f76b0cffef819700",
+    "Size": 199834
+  },
+  "libraries/com/electronwill/night-config/core/3.7.4/core-3.7.4.jar": {
+    "Hash": "ca45c88482c0f909810889df14a05350bf8ac7b82c57ebbbaf32aace8ddb6b52",
+    "Size": 360099
+  },
+  "libraries/com/electronwill/night-config/core/3.8.3/core-3.8.3.jar": {
+    "Hash": "971dc88c1c22085611ee1c300f5bbf8595938178e819befbb5e98c3cbd272b79",
+    "Size": 382911
+  },
+  "libraries/com/electronwill/night-config/toml/3.6.3/toml-3.6.3.jar": {
+    "Hash": "721b9484f2c35e1a051d5d72254b76ab98ae799858bd5daa8217a7124ef728df",
+    "Size": 31288
+  },
+  "libraries/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar": {
+    "Hash": "3cb3d0ef3352e204cda68215fbe41afdc7f56425ef4fd8e84006964a656117d4",
+    "Size": 31816
+  },
+  "libraries/com/electronwill/night-config/toml/3.7.4/toml-3.7.4.jar": {
+    "Hash": "835783cb048326b02dd701e04a7edaf141068da1e4554a1f1d37466bb4d7810b",
+    "Size": 39542
+  },
+  "libraries/com/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar": {
+    "Hash": "ccb92882264bf071e3916ab122fe5ea3e211b8ebf199201698a1324f151f928f",
+    "Size": 39516
+  },
+  "libraries/com/github/jponge/lzma-java/1.3/lzma-java-1.3.jar": {
+    "Hash": "75ccc0e24d37ed5b8916e1bcffad1e067c2b1cfa21b635287f968db5c3c1963a",
+    "Size": 51041
+  },
+  "libraries/com/github/oshi/oshi-core/5.8.2/oshi-core-5.8.2.jar": {
+    "Hash": "420221969ad518ebbb72ac8a3f4d27cede0322a09db45515c6dcdeca1820a202",
+    "Size": 879038
+  },
+  "libraries/com/github/oshi/oshi-core/5.8.5/oshi-core-5.8.5.jar": {
+    "Hash": "fe16bd8836eecf3d152585c2151322273b68237d13f223e662e0db959dd13680",
+    "Size": 879623
+  },
+  "libraries/com/github/oshi/oshi-core/6.2.2/oshi-core-6.2.2.jar": {
+    "Hash": "efbca93df18f3eb16964a92d8342f0674dd5d90da575ef8e04ef2e4eabec6910",
+    "Size": 947865
+  },
+  "libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar": {
+    "Hash": "fef001a7a13515c273f30915915580782afbc45273cc07aa15994e51563ef310",
+    "Size": 979212
+  },
+  "libraries/com/github/oshi/oshi-core/6.6.5/oshi-core-6.6.5.jar": {
+    "Hash": "ec2afad57aca1d362c3b313c258aa9f66b517a28c60162a70d5fab3ae1659288",
+    "Size": 991378
+  },
+  "libraries/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar": {
+    "Hash": "b29ba9bce041e6ea822203d5b5a692660c87551241510ebc76eedffe684844c7",
+    "Size": 1022125
+  },
+  "libraries/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar": {
+    "Hash": "03d0329547c13da9e17c634d1049ea2ead093925e290567e1a364fd6b1fc7ff8",
+    "Size": 13704
+  },
+  "libraries/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar": {
+    "Hash": "9e6814cb71816988a4fd1b07a993a8f21bb7058d522c162b1de849e19bea54ae",
+    "Size": 16017
+  },
+  "libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar": {
+    "Hash": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+    "Size": 4617
+  },
+  "libraries/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar": {
+    "Hash": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064",
+    "Size": 4740
+  },
+  "libraries/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar": {
+    "Hash": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+    "Size": 10763
+  },
+  "libraries/com/google/guava/guava/20.0/guava-20.0.jar": {
+    "Hash": "36a666e3b71ae7f0f0dca23654b67e086e6c93d192f60ba5dfd5519db6c288c8",
+    "Size": 2442625
+  },
+  "libraries/com/google/guava/guava/21.0/guava-21.0.jar": {
+    "Hash": "972139718abc8a4893fa78cba8cf7b2c903f35c97aaf44fa3031b0669948b480",
+    "Size": 2521113
+  },
+  "libraries/com/google/guava/guava/25.1-jre/guava-25.1-jre.jar": {
+    "Hash": "6db0c3a244c397429c2e362ea2837c3622d5b68bb95105d37c21c36e5bc70abf",
+    "Size": 2734339
+  },
+  "libraries/com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar": {
+    "Hash": "d5be94d65e87bd219fb3193ad1517baa55a3b88fc91d21cf735826ab5af087b9",
+    "Size": 2974216
+  },
+  "libraries/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar": {
+    "Hash": "a42edc9cab792e39fe39bb94f3fca655ed157ff87a8af78e1d6ba5b07c4a00ab",
+    "Size": 2959479
+  },
+  "libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar": {
+    "Hash": "bc65dea7cfd9e4dacf8419d8af0e741655857d27885bb35d943d7187fc3a8fce",
+    "Size": 3041591
+  },
+  "libraries/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar": {
+    "Hash": "4bf0e2c5af8e4525c96e8fde17a4f7307f97f8478f11c4c8e35a0e3298ae4e90",
+    "Size": 3079289
+  },
+  "libraries/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar": {
+    "Hash": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7",
+    "Size": 3017283
+  },
+  "libraries/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar": {
+    "Hash": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3",
+    "Size": 3064793
+  },
+  "libraries/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar": {
+    "Hash": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+    "Size": 2199
+  },
+  "libraries/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar": {
+    "Hash": "2994a7eb78f2710bd3d3bfb639b2c94e219cedac0d4d084d516e78c16dddecf6",
+    "Size": 8782
+  },
+  "libraries/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar": {
+    "Hash": "f02a95fa1a5e95edb3ed859fd0fb7df709d121a35290eff8b74dce2ab7f4d6ed",
+    "Size": 9301
+  },
+  "libraries/com/ibm/icu/icu4j/66.1/icu4j-66.1.jar": {
+    "Hash": "5dcca993f67fd6c357774f498d49b7e189b1d9a2cfce050cb4ee1dd96c800f1a",
+    "Size": 12935630
+  },
+  "libraries/com/ibm/icu/icu4j/69.1/icu4j-69.1.jar": {
+    "Hash": "98286f3d538bc7bde87d70bf2cac3acc9ed7b7fe941db5e94a8c3fa13516f963",
+    "Size": 13356812
+  },
+  "libraries/com/ibm/icu/icu4j/70.1/icu4j-70.1.jar": {
+    "Hash": "2b4d8d4e098e86aa5f905ec81c46751d218b16afd3f7fc02b64f80dd20fffa20",
+    "Size": 13708936
+  },
+  "libraries/com/ibm/icu/icu4j/71.1/icu4j-71.1.jar": {
+    "Hash": "91c4f8ebf0ceb489547098fe9d5c09a65eb419caea6ed714867f5280800bcf1a",
+    "Size": 13963762
+  },
+  "libraries/com/ibm/icu/icu4j/73.2/icu4j-73.2.jar": {
+    "Hash": "29280822f4b0796acef1f79b90b1d0c1edd86c10e876a848e04b8a6298a16bf9",
+    "Size": 14567819
+  },
+  "libraries/com/ibm/icu/icu4j/76.1/icu4j-76.1.jar": {
+    "Hash": "732cdf18121b1642899da1f5e37e52cc7f48e3ec07fa737105d4603976781b33",
+    "Size": 14621879
+  },
+  "libraries/com/ibm/icu/icu4j/77.1/icu4j-77.1.jar": {
+    "Hash": "b3640b9f416a4411fd33c59abbeea8fd57d024c23e1819bf9673220a97499fe3",
+    "Size": 14663227
+  },
+  "libraries/com/ibm/icu/icu4j/78.3/icu4j-78.3.jar": {
+    "Hash": "e962c1758d9659ea1e1fbab99c58683f654d304e1126ace19aaabfe39e0edb25",
+    "Size": 15156073
+  },
+  "libraries/com/machinezoo/noexception/noexception/1.7.1/noexception-1.7.1.jar": {
+    "Hash": "3d70aaea3904918587a21bdf99ab6ade9ab1dd0eaf6119344ba513f60f575816",
+    "Size": 250861
+  },
+  "libraries/com/microsoft/azure/msal4j/1.17.2/msal4j-1.17.2.jar": {
+    "Hash": "797530d79d750700da2ecb70a27718d747e59c44ed3829a6d18f06c915721e1b",
+    "Size": 366717
+  },
+  "libraries/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar": {
+    "Hash": "414d4fe3c66c7bb1a741014f352e5f0a8329172703e7fbb0020d232a8c8385b1",
+    "Size": 392813
+  },
+  "libraries/com/microsoft/azure/msal4j/1.24.1/msal4j-1.24.1.jar": {
+    "Hash": "12e62f79d1a71d176a41c168c0587f8167f0add99b78f006f39595bd7242aebe",
+    "Size": 396486
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/mcp_config-1.20.1-20230612.114412-mappings-merged.txt": {
+    "Hash": "43660881d0a5fff41cbde7a818726a8c950c39b1380b65cbc3b2d3290963bff1",
+    "Size": 4558114
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/mcp_config-1.20.1-20230612.114412-mappings.txt": {
+    "Hash": "19ae000175bfb58e5b26406c31a0e501bfb40000b078fee2f00ea60a8c7ed453",
+    "Size": 5653149
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/mcp_config-1.20.1-20230612.114412.zip": {
+    "Hash": "f46d1050d8bed9046886b90a0d2fb80b4c6b5120fc35d32e5d37498dbe0a6d2a",
+    "Size": 1740711
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.21.1-20240808.132146/mcp_config-1.21.1-20240808.132146-srg2off.jar": {
+    "Hash": "95a92957e05314dbdb01ec69d74dcf0ca651c5ce3cabd78a52900956d15fc9c9",
+    "Size": 567256
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.21.10-20251007.101210/mcp_config-1.21.10-20251007.101210-srg2off.jar": {
+    "Hash": "d0f796ad3da7fcd647622a61a3e5f1b6e9fa108a34b333ee085c15a6b6f910a4",
+    "Size": 669662
+  },
+  "libraries/de/oceanlabs/mcp/mcp_config/1.21.11-20251223.124241/mcp_config-1.21.11-20251223.124241-srg2off.jar": {
+    "Hash": "cb357de5457645457beb308eb61f238382b3307172a1044e5baecf42ac0caab8",
+    "Size": 689876
+  },
+  "libraries/io/github/classgraph/classgraph/4.8.110/classgraph-4.8.110.jar": {
+    "Hash": "a070b599da15fd66f892a09b7d7d47785e276943b570e382aaf8aac0f0f211b2",
+    "Size": 535019
+  },
+  "libraries/io/github/llamalad7/mixinextras-forge/0.5.0/mixinextras-forge-0.5.0.jar": {
+    "Hash": "12eed47509e3733a59135a52edd8a90807332248d292b7f1668afd42407ca01d",
+    "Size": 630114
+  },
+  "libraries/io/github/llamalad7/mixinextras-forge/0.5.3/mixinextras-forge-0.5.3.jar": {
+    "Hash": "89d60f6bf1f29664319acfa80e777abc03fde674370af52e94a9a2e452b98833",
+    "Size": 632600
+  },
+  "libraries/it/unimi/dsi/fastutil/8.2.1/fastutil-8.2.1.jar": {
+    "Hash": "7d336e2b61ddf6e4193a55627b7e606bf42b7e2f652df2fb836fc343dd51ba4a",
+    "Size": 18800417
+  },
+  "libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar": {
+    "Hash": "b5543ee08d062d551cf0a5c9bc0fb70588b0382079029ba48941fa9c9be8a5d4",
+    "Size": 23326598
+  },
+  "libraries/it/unimi/dsi/fastutil/8.5.15/fastutil-8.5.15.jar": {
+    "Hash": "cffeb6673bdf1e6e4377d684df2f55ac359cf5cf6df613e05e62deeea500936a",
+    "Size": 23730770
+  },
+  "libraries/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar": {
+    "Hash": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a",
+    "Size": 23965563
+  },
+  "libraries/it/unimi/dsi/fastutil/8.5.6/fastutil-8.5.6.jar": {
+    "Hash": "5021369bdc72e2ca24222d036c9b35c9733dc9c082a0891c4dba5a583663f30b",
+    "Size": 23565248
+  },
+  "libraries/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar": {
+    "Hash": "9578bf2a1700cf20d21746a2ee89e57ba1abbd37fa9feda68ff5e9a28473a7f9",
+    "Size": 23376043
+  },
+  "libraries/libraries/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar": {
+    "Hash": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+    "Size": 8284
+  },
+  "libraries/libraries/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar": {
+    "Hash": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+    "Size": 130343
+  },
+  "libraries/libraries/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar": {
+    "Hash": "7ec9207f47bc8847a16566b9a3b4ced8d073c49592897eb30ce2aaf643fdfcab",
+    "Size": 88749
+  },
+  "libraries/libraries/net/jodah/typetools/0.6.3/typetools-0.6.3.jar": {
+    "Hash": "408300867804be05d1083cc0287dd3a21295a9e76090e288013ba5a4182dc96d",
+    "Size": 18281
+  },
+  "libraries/libraries/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar": {
+    "Hash": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+    "Size": 77756
+  },
+  "libraries/libraries/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar": {
+    "Hash": "db32dc040af2eea1216a145a3f5fc6bc45d006740fe696da5a9a445006167c9f",
+    "Size": 31872
+  },
+  "libraries/libraries/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar": {
+    "Hash": "c9c9aab0979e08a0489fc497ba433276648d5192608e53535bad881dfe14d712",
+    "Size": 64014
+  },
+  "libraries/libraries/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.20/fmlearlydisplay-1.20.1-47.4.20.jar": {
+    "Hash": "ae4f2216c029995d68a61cfb730b979eae3184e5c72ef16c375317dd8a21d7c4",
+    "Size": 170513
+  },
+  "libraries/libraries/net/minecraftforge/fmlloader/1.20.1-47.4.20/fmlloader-1.20.1-47.4.20.jar": {
+    "Hash": "957191be01acc0ebdfb9bd7c69d2e33ce73677028425adbc6057040eab4866c6",
+    "Size": 270672
+  },
+  "libraries/libraries/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar": {
+    "Hash": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+    "Size": 29831
+  },
+  "libraries/libraries/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar": {
+    "Hash": "beaa1875dd433f2dd152395c3e3c52ef2bb99f20b74860a07d70f7c4626e56d4",
+    "Size": 32195
+  },
+  "libraries/libraries/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar": {
+    "Hash": "6141c710b5b7b673bd544740a31339f0754d7a794cc46b952b7ef7897b7ce265",
+    "Size": 15895
+  },
+  "libraries/libraries/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar": {
+    "Hash": "f7acfbafc9a715ee7d7ce2d539815b3ebccebc5064e0a7252c4a6a1c71d1e740",
+    "Size": 17374
+  },
+  "libraries/libraries/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar": {
+    "Hash": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a",
+    "Size": 2572
+  },
+  "libraries/libraries/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar": {
+    "Hash": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+    "Size": 2834
+  },
+  "libraries/libraries/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar": {
+    "Hash": "912e432c9355c4b2025d788ed87fd72bb95542e2fc967ad6875fbbeb6e1c7a1c",
+    "Size": 15977
+  },
+  "libraries/libraries/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar": {
+    "Hash": "a80502c3140ae7acfbb1f57847c8eb1c101461a969215ec38c3f1ebdff61ac29",
+    "Size": 337868
+  },
+  "libraries/libraries/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar": {
+    "Hash": "4d1037c7110027ed64816c510fad2afa0a5aa9bbc38fb9f0e772870823fcad2a",
+    "Size": 150765
+  },
+  "libraries/libraries/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar": {
+    "Hash": "eb6115680f732562f0e8e6777f127dece81e23b25015925f3c4a2a900d48cc9e",
+    "Size": 211712
+  },
+  "libraries/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar": {
+    "Hash": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+    "Size": 1089277
+  },
+  "libraries/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar": {
+    "Hash": "79b5a4f5829e1a49a415711f7fb8eb5b9ad22defa72929fda2da96ec30d3f018",
+    "Size": 208338
+  },
+  "libraries/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar": {
+    "Hash": "c3334ff39cf0ab3b54925619101054c90098b7c733b1e7834c7b75e4c41e84a5",
+    "Size": 7508
+  },
+  "libraries/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar": {
+    "Hash": "2a4b447c6944a2b89e383c1eed9a26bb5cc60330a5bb26ef0a912a38d52df935",
+    "Size": 2347
+  },
+  "libraries/net/neoforged/fancymodloader/earlydisplay/4.0.42/earlydisplay-4.0.42.jar": {
+    "Hash": "6410270f0749c4d4666ad9259a97f4066cd2c8cdb88b70b017145df6cf1502ec",
+    "Size": 261718
+  },
+  "libraries/net/neoforged/fancymodloader/loader/4.0.42/loader-4.0.42.jar": {
+    "Hash": "182fcee7ed6e2be4c815bd08d2c766d355c58ab1e227b6ffd84ed26a0f71b6d6",
+    "Size": 504899
+  },
+  "libraries/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar": {
+    "Hash": "9d73d565b775c8ec9da83da6d2a25454c7aad95eba22f64def9261f214cc49ba",
+    "Size": 624217
+  },
+  "libraries/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar": {
+    "Hash": "023a5a0cc7579fbf10a0bdd2a47a8ac1a10046a6432fef36ec850ab1ccf5504d",
+    "Size": 9379
+  },
+  "libraries/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar": {
+    "Hash": "fc695a63f7cdc7f673f7a94d94c9f35518850594bd8fa5c933b0fff38352d8bb",
+    "Size": 83543
+  },
+  "libraries/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar": {
+    "Hash": "fe98ac94c75afcf77b1b6156effcffe72140d861f7e165303c35a5abe1a4f834",
+    "Size": 7790
+  },
+  "libraries/net/sf/jopt-simple/jopt-simple/5.0.3/jopt-simple-5.0.3.jar": {
+    "Hash": "6f45c00908265947c39221035250024f2caec9a15c1c8cf553ebeecee289f342",
+    "Size": 78175
+  },
+  "libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar": {
+    "Hash": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+    "Size": 78146
+  },
+  "libraries/net/sf/jopt-simple/jopt-simple/6.0-alpha-3/jopt-simple-6.0-alpha-3.jar": {
+    "Hash": "d440ceb839d6adb5cfa81aa321813d60255e68a3e9ca564c91126599310abde5",
+    "Size": 79368
+  },
+  "libraries/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.jar": {
+    "Hash": "6a594721d51444fd97b3eaefc998a77f606dedb03def494f74755aead3c9df3e",
+    "Size": 752798
+  },
+  "libraries/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar": {
+    "Hash": "6aecfd5459728a595601cfa07258d131972ffc39b492eb48bdd596577a2f244a",
+    "Size": 1018316
+  },
+  "libraries/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar": {
+    "Hash": "051aceb8bbcc62d0f5b2b8ac72c53767f9c59bfbd050151e65bef6f51c8ed9c9",
+    "Size": 1078328
+  },
+  "libraries/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar": {
+    "Hash": "293d80f54b536b74095dcd7ea3cf0a29bbfc3402519281332495f4420d370d16",
+    "Size": 1087319
+  },
+  "libraries/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar": {
+    "Hash": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+    "Size": 1117221
+  },
+  "libraries/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.jar": {
+    "Hash": "5fca136503f86ecc6cb61fbd17b137d59e56b45c7a5494e6b8fd3cabd4697fbd",
+    "Size": 365552
+  },
+  "libraries/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar": {
+    "Hash": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+    "Size": 587402
+  },
+  "libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar": {
+    "Hash": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c",
+    "Size": 657952
+  },
+  "libraries/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar": {
+    "Hash": "6ee731df5c8e5a2976a1ca023b6bb320ea8d3539fbe64c8a1d5cb765127c33b4",
+    "Size": 673587
+  },
+  "libraries/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar": {
+    "Hash": "32733ab4bc90b45b63eb72677d886961003fd4ed113e07b1028f9877cb2ac735",
+    "Size": 709075
+  },
+  "libraries/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar": {
+    "Hash": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4",
+    "Size": 713862
+  },
+  "libraries/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.jar": {
+    "Hash": "8ac96fc686512d777fca85e144f196cd7cfe0c0aec23127229497d1a38ff651c",
+    "Size": 479881
+  },
+  "libraries/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.jar": {
+    "Hash": "dac807f65b07698ff39b1b07bfef3d87ae3fd46d91bbf8a2bc02b2a831616f68",
+    "Size": 501879
+  },
+  "libraries/org/apache/commons/commons-text/1.3/commons-text-1.3.jar": {
+    "Hash": "8185b3a5311092d83ed1f184c2d093b3105d726bbd76867c32b3511542bb99a8",
+    "Size": 182954
+  },
+  "libraries/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar": {
+    "Hash": "9844cc9b5440d65a88d28bcba9d771374d2dfdab898848cda164611091633013",
+    "Size": 589512
+  },
+  "libraries/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar": {
+    "Hash": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743",
+    "Size": 780321
+  },
+  "libraries/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar": {
+    "Hash": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6",
+    "Size": 785639
+  },
+  "libraries/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar": {
+    "Hash": "abd02320e2356f89d054dae4cf02306bef20a9cf7865b3ac94ec7552b4f1528b",
+    "Size": 282269
+  },
+  "libraries/org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.jar": {
+    "Hash": "f956209e450cb1d0c51776dfbd23e53e9dd8db9a1298ed62b70bf0944ba63b28",
+    "Size": 328436
+  },
+  "libraries/org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar": {
+    "Hash": "3cbaed088c499a10f96dde58f39dc0e7985171abd88138ca1655a872011bb142",
+    "Size": 328324
+  },
+  "libraries/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar": {
+    "Hash": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f",
+    "Size": 327891
+  },
+  "libraries/org/apache/maven/maven-artifact/3.6.3/maven-artifact-3.6.3.jar": {
+    "Hash": "61b20da4e1e3db837630d0810a6a7a5ac9fb7ea31b0a55638062aad6e479c09c",
+    "Size": 57824
+  },
+  "libraries/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar": {
+    "Hash": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee",
+    "Size": 58077
+  },
+  "libraries/org/apache/maven/maven-artifact/3.8.8/maven-artifact-3.8.8.jar": {
+    "Hash": "813233a8485cbaf97b1f9a2c17cef723b068f7260a4319cf4958f221d04b9937",
+    "Size": 58097
+  },
+  "libraries/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar": {
+    "Hash": "2068320bd6bad744c3673ab048f67e30bef8f518996fa380033556600669905d",
+    "Size": 3482
+  },
+  "libraries/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.jar": {
+    "Hash": "76d174792540e2775af94d03d10fb2d3c776e2cd0ac0ebf427d3e570072bb9ce",
+    "Size": 263253
+  },
+  "libraries/org/openjdk/nashorn/nashorn-core/15.3/nashorn-core-15.3.jar": {
+    "Hash": "efc4f1e6164377a6a347dae255cf764fb3e5461cafd859abbdfb39e2dc831b62",
+    "Size": 2167288
+  },
+  "libraries/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar": {
+    "Hash": "6f816e84dfd63a81d4eaa7829c08337bbaff3ec683ff3bf6bbd90d017a00dc6f",
+    "Size": 2167292
+  },
+  "libraries/org/ow2/asm/asm/9.1/asm-9.1.jar": {
+    "Hash": "cda4de455fab48ff0bcb7c48b4639447d4de859a7afc30a094a986f0936beba2",
+    "Size": 121790
+  },
+  "libraries/org/ow2/asm/asm/9.2/asm-9.2.jar": {
+    "Hash": "b9d4fe4d71938df38839f0eca42aaaa64cf8b313d678da036f0cb3ca199b47f5",
+    "Size": 122004
+  },
+  "libraries/org/ow2/asm/asm/9.3/asm-9.3.jar": {
+    "Hash": "1263369b59e29c943918de11d6d6152e2ec6085ce63e5710516f8c67d368e4bc",
+    "Size": 122176
+  },
+  "libraries/org/ow2/asm/asm/9.5/asm-9.5.jar": {
+    "Hash": "b62e84b5980729751b0458c534cf1366f727542bb8d158621335682a460f0353",
+    "Size": 121863
+  },
+  "libraries/org/ow2/asm/asm/9.6/asm-9.6.jar": {
+    "Hash": "3c6fac2424db3d4a853b669f4e3d1d9c3c552235e19a319673f887083c2303a1",
+    "Size": 123598
+  },
+  "libraries/org/ow2/asm/asm/9.8/asm-9.8.jar": {
+    "Hash": "876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051",
+    "Size": 126113
+  },
+  "libraries/org/ow2/asm/asm/9.9/asm-9.9.jar": {
+    "Hash": "03d99a74ad1ee5c71334ef67437f4ef4fe3488caa7c96d8645abc73c8e2017d4",
+    "Size": 126122
+  },
+  "libraries/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar": {
+    "Hash": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd",
+    "Size": 126252
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.1/asm-analysis-9.1.jar": {
+    "Hash": "81a88041b1b8beda5a8a99646098046c48709538270c49def68abff25ac3be34",
+    "Size": 34257
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar": {
+    "Hash": "878fbe521731c072d14d2d65b983b1beae6ad06fda0007b6a8bae81f73f433c4",
+    "Size": 34257
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.3/asm-analysis-9.3.jar": {
+    "Hash": "37fd5392bb2cf4c15f202ffefd46d0e92bb34ff848c549f30d426a60d6b29495",
+    "Size": 34276
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.5/asm-analysis-9.5.jar": {
+    "Hash": "39f1cf1791335701c3b02cae7b2bc21057ec9a55b2240789cb6d552b2b2c62fa",
+    "Size": 33978
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.6/asm-analysis-9.6.jar": {
+    "Hash": "d92832d7c37edc07c60e2559ac6118b31d642e337a6671edcb7ba9fae68edbbb",
+    "Size": 34041
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar": {
+    "Hash": "e640732fbcd3c6271925a504f125e38384688f4dfbbf92c8622dfcee0d09edb9",
+    "Size": 35151
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar": {
+    "Hash": "6a15d28e8bd29ba4fd5bca4baf9b50e8fba2d7b51fbf78cfa0c875a7214c678b",
+    "Size": 35149
+  },
+  "libraries/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar": {
+    "Hash": "6260bffc8ec008dd1b713702c7994e2c94d188a3da5bef9e87278a16df6a7522",
+    "Size": 35170
+  },
+  "libraries/org/ow2/asm/asm-commons/9.1/asm-commons-9.1.jar": {
+    "Hash": "afcb26dc1fc12c0c4a99ada670908dd82e18dfc488caf5ee92546996b470c00c",
+    "Size": 72641
+  },
+  "libraries/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar": {
+    "Hash": "be4ce53138a238bb522cd781cf91f3ba5ce2f6ca93ec62d46a162a127225e0a6",
+    "Size": 72642
+  },
+  "libraries/org/ow2/asm/asm-commons/9.3/asm-commons-9.3.jar": {
+    "Hash": "a347c24732db2aead106b6e5996a015b06a3ef86e790a4f75b61761f0d2f7f39",
+    "Size": 72716
+  },
+  "libraries/org/ow2/asm/asm-commons/9.5/asm-commons-9.5.jar": {
+    "Hash": "72eee9fbafb9de8d9463f20dd584a48ceeb7e5152ad4c987bfbe17dd4811c9ae",
+    "Size": 72209
+  },
+  "libraries/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.jar": {
+    "Hash": "7aefd0d5c0901701c69f7513feda765fb6be33af2ce7aa17c5781fc87657c511",
+    "Size": 72194
+  },
+  "libraries/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar": {
+    "Hash": "3301a1c1cb4c59fcc5292648dac1d7c5aed4c0f067dfbe88873b8cdfe77404f4",
+    "Size": 73498
+  },
+  "libraries/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar": {
+    "Hash": "db2f6f26150bbe7c126606b4a1151836bcc22a1e05a423b3585698bece995ff8",
+    "Size": 74348
+  },
+  "libraries/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar": {
+    "Hash": "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88",
+    "Size": 75010
+  },
+  "libraries/org/ow2/asm/asm-tree/9.1/asm-tree-9.1.jar": {
+    "Hash": "fd00afa49e9595d7646205b09cecb4a776a8ff0ba06f2d59b8f7bf9c704b4a73",
+    "Size": 52662
+  },
+  "libraries/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar": {
+    "Hash": "aabf9bd23091a4ebfc109c1f3ee7cf3e4b89f6ba2d3f51c5243f16b3cffae011",
+    "Size": 52660
+  },
+  "libraries/org/ow2/asm/asm-tree/9.3/asm-tree-9.3.jar": {
+    "Hash": "ae629c2609f39681ef8d140a42a23800464a94f2d23e36d8f25cd10d5e4caff4",
+    "Size": 52669
+  },
+  "libraries/org/ow2/asm/asm-tree/9.5/asm-tree-9.5.jar": {
+    "Hash": "3c33a648191079aeaeaeb7c19a49b153952f9e40fe86fbac5205554ddd9acd94",
+    "Size": 51944
+  },
+  "libraries/org/ow2/asm/asm-tree/9.6/asm-tree-9.6.jar": {
+    "Hash": "c43ecf17b539c777e15da7b5b86553b377e2d39a683de6285567d5283888e7ef",
+    "Size": 51935
+  },
+  "libraries/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar": {
+    "Hash": "14b7880cb7c85eed101e2710432fc3ffb83275532a6a894dc4c4095d49ad59f1",
+    "Size": 51934
+  },
+  "libraries/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar": {
+    "Hash": "42178f3775c9c63f9e5e1446747d29b4eca4d91bd6e75e5c43cfa372a47d38c6",
+    "Size": 51947
+  },
+  "libraries/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar": {
+    "Hash": "0f3555096b720b820bbacab0b515589bee0200bee099bda14c561738ae837ba1",
+    "Size": 51963
+  },
+  "libraries/org/ow2/asm/asm-util/9.1/asm-util-9.1.jar": {
+    "Hash": "380e2ecd16f7cc0f1a76ba9ba049179b5760a57b282a87a4c653caeff2cd5bd6",
+    "Size": 84679
+  },
+  "libraries/org/ow2/asm/asm-util/9.5/asm-util-9.5.jar": {
+    "Hash": "c467f1bb3c08888f47243e2d475209b34a772d627e44fca06752e18bb038bd74",
+    "Size": 91076
+  },
+  "libraries/org/ow2/asm/asm-util/9.6/asm-util-9.6.jar": {
+    "Hash": "c635a7402f4aa9bf66b2f4230cea62025a0fe1cd63e8729adefc9b1994fac4c3",
+    "Size": 91131
+  },
+  "libraries/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar": {
+    "Hash": "8ba0460ecb28fd0e2980e5f3ef3433a513a457bc077f81a53bdc75b587a08d15",
+    "Size": 94559
+  },
+  "libraries/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar": {
+    "Hash": "3842e13cfe324ee9ab7cdc4914be9943541ead397c17e26daf0b8a755bede717",
+    "Size": 94565
+  },
+  "libraries/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar": {
+    "Hash": "c5ebbbeaf68126af094b42fa4800f59bc4413abd02d95b9aefad722cd257e207",
+    "Size": 94643
+  },
+  "libraries/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar": {
+    "Hash": "ac5b27a634942391ca113850ee7db01df1499a240174021263501c05fc653b44",
+    "Size": 75717
+  },
+  "libraries/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar": {
+    "Hash": "4c2e043200edd9ee7ba6fc378bd5c17784a5bf2388e152d208068b51fd0839cf",
+    "Size": 374895
+  },
+  "libraries/com/fasterxml/jackson/core/jackson-databind/2.13.4.2/jackson-databind-2.13.4.2.jar": {
+    "Hash": "ba1a368137f9b92f48dd07f299ff7a782a69487b853ef5578215426fcde8f08b",
+    "Size": 1531681
+  },
+  "libraries/com/github/stephenc/jcip/jcip-annotations/1.0-1/jcip-annotations-1.0-1.jar": {
+    "Hash": "4fccff8382aafc589962c4edb262f6aa595e34f1e11e61057d1c6a96e8fc7323",
+    "Size": 4722
+  },
+  "libraries/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar": {
+    "Hash": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+    "Size": 19936
+  },
+  "libraries/com/google/code/gson/gson/2.10/gson-2.10.jar": {
+    "Hash": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+    "Size": 286235
+  },
+  "libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar": {
+    "Hash": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593",
+    "Size": 283367
+  },
+  "libraries/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar": {
+    "Hash": "57928d6e5a6edeb2abd3770a8f95ba44dce45f3b23b7a9dc2b309c581552a78b",
+    "Size": 298435
+  },
+  "libraries/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar": {
+    "Hash": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0",
+    "Size": 289901
+  },
+  "libraries/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar": {
+    "Hash": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+    "Size": 313604
+  },
+  "libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar": {
+    "Hash": "c6221763bd79c4f1c3dc7f750b5f29a0bb38b367b81314c4f71896e340c40825",
+    "Size": 231952
+  },
+  "libraries/com/google/code/gson/gson/2.8.8/gson-2.8.8.jar": {
+    "Hash": "c6f3152b0c39c1b7ebe267e99604a750e9d5585b2f3f2e19d6fbd7ec9080d0fb",
+    "Size": 242047
+  },
+  "libraries/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar": {
+    "Hash": "d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e",
+    "Size": 258075
+  },
+  "libraries/libraries/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar": {
+    "Hash": "1bc71c67b54ba9c8e5030b3ddaef7dee16ae43fee6850368f76b0cffef819700",
+    "Size": 199834
+  },
+  "libraries/libraries/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar": {
+    "Hash": "3cb3d0ef3352e204cda68215fbe41afdc7f56425ef4fd8e84006964a656117d4",
+    "Size": 31816
+  },
+  "libraries/libraries/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar": {
+    "Hash": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee",
+    "Size": 58077
+  },
+  "libraries/libraries/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar": {
+    "Hash": "6f816e84dfd63a81d4eaa7829c08337bbaff3ec683ff3bf6bbd90d017a00dc6f",
+    "Size": 2167292
+  },
+  "libraries/libraries/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar": {
+    "Hash": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd",
+    "Size": 126252
+  },
+  "libraries/libraries/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar": {
+    "Hash": "6260bffc8ec008dd1b713702c7994e2c94d188a3da5bef9e87278a16df6a7522",
+    "Size": 35170
+  },
+  "libraries/libraries/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar": {
+    "Hash": "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88",
+    "Size": 75010
+  },
+  "libraries/libraries/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar": {
+    "Hash": "0f3555096b720b820bbacab0b515589bee0200bee099bda14c561738ae837ba1",
+    "Size": 51963
+  },
+  "libraries/libraries/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar": {
+    "Hash": "c5ebbbeaf68126af094b42fa4800f59bc4413abd02d95b9aefad722cd257e207",
+    "Size": 94643
+  },
+  "libraries/net/java/dev/jna/jna/4.4.0/jna-4.4.0.jar": {
+    "Hash": "c4dadeeecaa90c8847902082aee5eb107fcf59c5d0e63a17fcaf273c0e2d2bd1",
+    "Size": 1091208
+  },
+  "libraries/net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar": {
+    "Hash": "e335c10679f743207d822c5f7948e930319835492575a9dba6b94f8a3b96fcc8",
+    "Size": 1756400
+  },
+  "libraries/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar": {
+    "Hash": "91a814ac4f40d60dee91d842e1a8ad874c62197984403d0e3c30d39e55cf53b3",
+    "Size": 1866196
+  },
+  "libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar": {
+    "Hash": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+    "Size": 1878533
+  },
+  "libraries/net/java/dev/jna/jna/5.15.0/jna-5.15.0.jar": {
+    "Hash": "a564158d28ab5127fc6a958028ed54279fe0999662c46425b6a3b09a2a52094d",
+    "Size": 2001532
+  },
+  "libraries/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar": {
+    "Hash": "b3a9408e7c51e08ef0e3bfcc08f443f6ec0f6191ba8cd7c18d53d2b22e5bdbc0",
+    "Size": 2002589
+  },
+  "libraries/net/java/dev/jna/jna/5.9.0/jna-5.9.0.jar": {
+    "Hash": "eafcc780b445434d3c5ae7fa2fb6665de1a7560d537d2c408a8e80cd14d27161",
+    "Size": 1729586
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.10.0/jna-platform-5.10.0.jar": {
+    "Hash": "1f71afd977051bf0109ef5e3767d4e2afd777be894d89788cc0f38ad68f6a16f",
+    "Size": 1343495
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.jar": {
+    "Hash": "8ce969116cac95bd61b07a8d5e07174b352e63301473caac72c395e3c08488d2",
+    "Size": 1356627
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar": {
+    "Hash": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+    "Size": 1369287
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.15.0/jna-platform-5.15.0.jar": {
+    "Hash": "18b7f6e7d34ce89309a6d9052ae1a987e8e64057e2f683e01e50f2f2b59cd153",
+    "Size": 1376668
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar": {
+    "Hash": "b7e3d46c87bad2eb409b0e704916bcd81206168e357312dfddd0e253679cd9e0",
+    "Size": 1378617
+  },
+  "libraries/net/java/dev/jna/jna-platform/5.9.0/jna-platform-5.9.0.jar": {
+    "Hash": "1903bc6d87f3ab92023957b91f45a9c8eb3515bad030356ce977201e5141b724",
+    "Size": 1343236
+  },
+  "libraries/net/java/dev/jna/platform/3.4.0/platform-3.4.0.jar": {
+    "Hash": "ea89d5090c8303ba4e9a0056e6d8a20429f3e021411e950bfd9eba3b6e6cf15c",
+    "Size": 913436
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.14.1/log4j-api-2.14.1.jar": {
+    "Hash": "8caf58db006c609949a0068110395a33067a2bad707c3da35e959c0473f9a916",
+    "Size": 300365
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.jar": {
+    "Hash": "c8c33e7e8e05496dae69cf0caac8c3092cffd937a164526e92922d2d566d0a55",
+    "Size": 301804
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.17.0/log4j-api-2.17.0.jar": {
+    "Hash": "ab9cadc80e234580e3f3c8c18644314fccd4b3cd3f7085d4e934866cb561b95d",
+    "Size": 301776
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar": {
+    "Hash": "5ccb24ad9f92e768d0bc456d3061a737951262df803e004d2cad096b75a88d60",
+    "Size": 317566
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar": {
+    "Hash": "5d7beae7ff15d8516d6517121d7f12a79a6ac180df64b5fcec55d5be21056e53",
+    "Size": 335001
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.24.1/log4j-api-2.24.1.jar": {
+    "Hash": "6e77bb229fc8dcaf09038beeb5e9030b22e9e01b51b458b0183ce669ebcc92ef",
+    "Size": 348428
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar": {
+    "Hash": "9fd66c9fe0bea06fa9666c147989a46cafaa92b4a88753697d3945cc43338cbb",
+    "Size": 349595
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.26.0/log4j-api-2.26.0.jar": {
+    "Hash": "820de7bbaf430eaf2e3e5ccb92f23e2085797c5ac4d4f7fc6c8b660fbefa1dbc",
+    "Size": 351126
+  },
+  "libraries/org/apache/logging/log4j/log4j-api/2.8.1/log4j-api-2.8.1.jar": {
+    "Hash": "1205ab764b1326f7d96d99baa4a4e12614599bf3d735790947748ee116511fa2",
+    "Size": 228859
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.14.1/log4j-core-2.14.1.jar": {
+    "Hash": "ade7402a70667a727635d5c4c29495f4ff96f061f12539763f6f123973b465b0",
+    "Size": 1745700
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.jar": {
+    "Hash": "419a8512895971b7b4f4f33e620d361254e5c9552b904b0474b09ddd4a6a220b",
+    "Size": 1789769
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.17.0/log4j-core-2.17.0.jar": {
+    "Hash": "65c33dc9b24a5e5f6cacae62680641582894749c7bf16c951032ef92f3e12a60",
+    "Size": 1789339
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.19.0/log4j-core-2.19.0.jar": {
+    "Hash": "b4a1796fab7bfc36df015c1b4052459147997e8d215a7199d71d05f9e747e4f4",
+    "Size": 1864386
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar": {
+    "Hash": "46dccecac556623d8e2ce8648496824a82951d139062a4e61148aff1a25ed18d",
+    "Size": 1900022
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.24.1/log4j-core-2.24.1.jar": {
+    "Hash": "00bcf388472ca80a687014181763b66d777177f22cbbf179fd60e1b1ac9bc9b0",
+    "Size": 1910958
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar": {
+    "Hash": "e50db7701430ff907981850ef527a41d51a53dd0017f53a0860afcbab8570277",
+    "Size": 2018265
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar": {
+    "Hash": "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902",
+    "Size": 2015101
+  },
+  "libraries/org/apache/logging/log4j/log4j-core/2.8.1/log4j-core-2.8.1.jar": {
+    "Hash": "815a73e20e90a413662eefe8594414684df3d5723edcd76070e1a5aee864616e",
+    "Size": 1402925
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j18-impl/2.14.1/log4j-slf4j18-impl-2.14.1.jar": {
+    "Hash": "a1fb22817799647a7b4b22199bb3d2e50f7851f490d8b67a3378e9f4ab399c3b",
+    "Size": 20688
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j18-impl/2.15.0/log4j-slf4j18-impl-2.15.0.jar": {
+    "Hash": "59fe1bae704100690335039688ce1edcd483201ba84d3cfeded1d49c155b8862",
+    "Size": 21223
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j18-impl/2.17.0/log4j-slf4j18-impl-2.17.0.jar": {
+    "Hash": "40bb460ce600aabf832be01141d07ed439fe288140aafae4fdc391d682e9cf43",
+    "Size": 21244
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.19.0/log4j-slf4j2-impl-2.19.0.jar": {
+    "Hash": "825605eacb2d5605b105c53d4108c18125e0f82f62960d0be583278b9c524f3c",
+    "Size": 27721
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar": {
+    "Hash": "1920cd69d8682c7ef249bb407a3d0685723aa1785867cf4c53258da6bf14da97",
+    "Size": 27364
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.24.1/log4j-slf4j2-impl-2.24.1.jar": {
+    "Hash": "644b6e3f0c40e5699ea0ca013844b138af440561d27226672e80b7aa1fdfc156",
+    "Size": 30133
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar": {
+    "Hash": "faffe8c867d59f813fb4bd1edf5354bfe86125811a7c9b305e5d225da8e7ea54",
+    "Size": 30232
+  },
+  "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.26.0/log4j-slf4j2-impl-2.26.0.jar": {
+    "Hash": "cfc1bddbd39e684b698ae968291d8a3b3a55ee0ec2ef3d3ea5c2336a9e151598",
+    "Size": 30211
+  }
+}
